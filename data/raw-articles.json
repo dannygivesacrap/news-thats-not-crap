@@ -14,9 +14,9 @@
     "link": "https://www.sciencedaily.com/releases/2026/11/261128005831.htm",
     "description": "Mount Sinai scientists have discovered a hidden molecular brake that restricts the regeneration of damaged nerve fibers. Releasing this brake improved movement and sensory recovery in injured mice, raising hopes for new treatments for spinal cord injuries and other neurological conditions.",
     "pubDate": "Sat, 28 Nov 2026 19:58:19 EST",
-    "source": "Science Daily Health",
+    "source": "Science Daily Top",
     "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261128005831.htm",
-    "category": "health",
+    "category": "science",
     "positivityScore": 12
   },
   {
@@ -48,6 +48,16 @@
     "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261123005337.htm",
     "category": "health",
     "positivityScore": 10
+  },
+  {
+    "title": "Good News in History, December 2",
+    "link": "https://www.goodnewsnetwork.org/events061202/",
+    "description": "Happy 43rd Birthday to Aaron Rodgers, the sensational NFL QB best known for his consistency, accuracy, and completions in the end zone. Playing almost his entire career with the Green Bay Packers, Rodgers led all NFL quarterbacks in touchdown-to-interception ratio with the lowest passing interception percentage for six seasons, and led four seasons in touchdown […]\nThe post Good News in History, December 2 appeared first on Good News Network.",
+    "pubDate": "Wed, 02 Dec 2026 08:00:00 +0000",
+    "source": "Good News Network",
+    "sourceUrl": "https://www.goodnewsnetwork.org/events061202/",
+    "category": "general",
+    "positivityScore": 9
   },
   {
     "title": "Making Peace With a Himalayan ‘Ghost’",
@@ -90,22 +100,32 @@
     "positivityScore": 9
   },
   {
+    "title": "EVs outsell petrol cars in EU over a full year for the first time",
+    "link": "https://www.theguardian.com/environment/2026/dec/02/evs-outsell-petrol-cars-eu-full-year-first-time",
+    "description": "Analysts hail milestone in shift to cleaner vehicles as EV sales reach record market shares in 49 countries\nElectric cars have outsold petrol cars in the EU for a full year for the first time, in what analysts have called a milestone in the global shift to cleaner vehicles.\nBattery electric vehicles (BEVs) rose to 23% of new car registrations in the EU in the 12 months to October 2026, while petrol cars fell to 22%, according to Ember, an energy thinktank.\n Continue reading...",
+    "pubDate": "Wed, 02 Dec 2026 07:00:23 GMT",
+    "source": "The Guardian Environment",
+    "sourceUrl": "https://www.theguardian.com/environment/2026/dec/02/evs-outsell-petrol-cars-eu-full-year-first-time",
+    "category": "climate",
+    "positivityScore": 8
+  },
+  {
+    "title": "Scientists grow potatoes in simulated Moon soil with remarkable results",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
+    "description": "Future astronauts could grow their own potatoes on the Moon using little more than lunar soil and recycled organic waste. NASA-funded researchers discovered that adding 30% vermicompost to simulated lunar soil allowed potatoes to grow just as successfully as those cultivated in Earth soil. The potatoes maintained their nutritional quality and showed no significant increase in naturally occurring toxins.",
+    "pubDate": "Tue, 01 Dec 2026 22:25:23 EST",
+    "source": "Science Daily Environment",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
+    "category": "climate",
+    "positivityScore": 8
+  },
+  {
     "title": "Scientists discover something unexpected in 1,000-year-old melon seeds",
     "link": "https://www.sciencedaily.com/releases/2026/11/261128014306.htm",
     "description": "Ancient melon seeds recovered from a medieval Chinese port reveal that melons grown centuries ago were likely far less sweet than modern varieties and originated in South Asia. Their jade-green flesh also hints at a remarkable connection between the evolution of crops and ancient Chinese artistic traditions.",
     "pubDate": "Sun, 29 Nov 2026 20:02:24 EST",
     "source": "Science Daily Environment",
     "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261128014306.htm",
-    "category": "climate",
-    "positivityScore": 8
-  },
-  {
-    "title": "NASA reveals Earth's ozone hole has grown to a size not seen in a decade",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261110042546.htm",
-    "description": "The Antarctic ozone hole expanded to its seventh-largest size on record in 2026, driven by unusual weather conditions that pushed it close to its historic maximum. Scientists say international restrictions on ozone-destroying chemicals prevented even greater damage, and Earth's protective ozone layer is still recovering.",
-    "pubDate": "Wed, 11 Nov 2026 07:32:48 EST",
-    "source": "Science Daily Climate",
-    "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261110042546.htm",
     "category": "climate",
     "positivityScore": 8
   },
@@ -120,15 +140,54 @@
     "positivityScore": 8
   },
   {
-    "title": "Only 1 in 6 in Asia feel fully ready to pay for breakthrough treatment, as medicine outpaces financial protection",
-    "link": "https://en.antaranews.com/news/446263/only-1-in-6-in-asia-feel-fully-ready-to-pay-for-breakthrough-treatment-as-medicine-outpaces-financial-protection",
-    "description": "Medicine can now do more than ever, from sharper diagnostics and AI, to precision medicine and advanced therapies. But a new whitepaper suggests that many ...",
-    "pubDate": "2026-11-30T04:00:26Z",
-    "source": "Antaranews.com",
-    "sourceUrl": "https://en.antaranews.com/news/446263/only-1-in-6-in-asia-feel-fully-ready-to-pay-for-breakthrough-treatment-as-medicine-outpaces-financial-protection",
-    "category": "science",
-    "author": "PR Wire",
-    "positivityScore": 8
+    "title": "Come Leave a Message After the Beep for Someone Who Needs Support–Or Listen if You Need One",
+    "link": "https://www.goodnewsnetwork.org/come-leave-a-message-after-the-beep-for-someone-who-needs-support-or-listen-if-you-need-one/",
+    "description": "If you had 30 seconds to offer someone words of comfort, inspiration, or advice, what would you say? A British creator, inspired by an uplifting message from a stranger he’ll never meet, decided to build a platform to allow others to experience the same: a message of support from someone they’ll never meet. Though anonymity […]\nThe post Come Leave a Message After the Beep for Someone Who Needs Support–Or Listen if You Need One appeared first on Good News Network.",
+    "pubDate": "Tue, 01 Dec 2026 19:30:10 +0000",
+    "source": "Good News Network",
+    "sourceUrl": "https://www.goodnewsnetwork.org/come-leave-a-message-after-the-beep-for-someone-who-needs-support-or-listen-if-you-need-one/",
+    "category": "general",
+    "positivityScore": 7
+  },
+  {
+    "title": "Giving Tuesday: Employees Turn Volunteer Hours into Grants from Target for Local Charities",
+    "link": "https://www.goodnewsnetwork.org/target-team-members-direct-1-million-giving-tuesday-grants/",
+    "description": "This Giving Tuesday, Target is recognizing 100 employees for their volunteer service and letting them direct a combined $1 million in grants to nonprofits of their choosing. This Year’s Grants Eleven of those team members—each of whom has logged at least 50 hours of volunteer work this year—were randomly chosen to direct $15,000 grants of […]\nThe post Giving Tuesday: Employees Turn Volunteer Hours into Grants from Target for Local Charities appeared first on Good News Network.",
+    "pubDate": "Tue, 01 Dec 2026 16:31:07 +0000",
+    "source": "Good News Network",
+    "sourceUrl": "https://www.goodnewsnetwork.org/target-team-members-direct-1-million-giving-tuesday-grants/",
+    "category": "general",
+    "positivityScore": 7
+  },
+  {
+    "title": "He Found His Late Grandfather’s Truck for Sale. The Owner Gave it to Him as a Surprise",
+    "link": "https://www.goodnewsnetwork.org/he-found-his-late-grandfathers-truck-for-sale-the-owner-gave-it-to-him-as-a-surprise/",
+    "description": "A Michigan man was shocked to see his grandfather’s tow truck after a seller turned down his lowball cash offer in order to give it to him for free. “I feel like it belongs to that family, and my soul and my heart just told me to do it,” said Rob Allor, who had been […]\nThe post He Found His Late Grandfather’s Truck for Sale. The Owner Gave it to Him as a Surprise appeared first on Good News Network.",
+    "pubDate": "Tue, 01 Dec 2026 14:00:16 +0000",
+    "source": "Good News Network",
+    "sourceUrl": "https://www.goodnewsnetwork.org/he-found-his-late-grandfathers-truck-for-sale-the-owner-gave-it-to-him-as-a-surprise/",
+    "category": "general",
+    "positivityScore": 7
+  },
+  {
+    "title": "‘One in a Million’ Yellow Fish with Mutated Pigmentation Caught by Scientists",
+    "link": "https://www.goodnewsnetwork.org/one-in-a-million-yellow-fish-with-mutated-pigmentation-caught-by-scientists/",
+    "description": "Described by US Fish and Wildlife Service biologists as “one-in-a-million,” scientists working on Lake Ontario hooked a native fish with a vibrant yellow pigmentation. It was a burbot—a North American fish that lives in the Great Lakes which typically bears a drab olive or brown coloration. This one, however, had xanthochromism, one of the rarest […]\nThe post ‘One in a Million’ Yellow Fish with Mutated Pigmentation Caught by Scientists appeared first on Good News Network.",
+    "pubDate": "Tue, 01 Dec 2026 12:30:43 +0000",
+    "source": "Good News Network",
+    "sourceUrl": "https://www.goodnewsnetwork.org/one-in-a-million-yellow-fish-with-mutated-pigmentation-caught-by-scientists/",
+    "category": "general",
+    "positivityScore": 7
+  },
+  {
+    "title": "Good News in History, December 1",
+    "link": "https://www.goodnewsnetwork.org/events061201/",
+    "description": "71 years ago today, the seamstress Rosa Parks refused to obey an order from a bus driver to give up her seat to a white man and was arrested for violating Montgomery, Alabama’s racial segregation laws. Although Parks was not the first person to ‘stand up’ in order to stay seated on a bus, her […]\nThe post Good News in History, December 1 appeared first on Good News Network.",
+    "pubDate": "Tue, 01 Dec 2026 08:00:00 +0000",
+    "source": "Good News Network",
+    "sourceUrl": "https://www.goodnewsnetwork.org/events061201/",
+    "category": "general",
+    "positivityScore": 7
   },
   {
     "title": "Service Dog Receives ‘Dogtorate,’ for Helping Owner Through University",
@@ -143,7 +202,7 @@
   {
     "title": "London Cabbies Volunteer to Take Sick Children on Tour of the City’s Christmas Lights",
     "link": "https://www.goodnewsnetwork.org/london-cabbies-volunteer-to-take-sick-children-on-tour-of-the-citys-christmas-lights/",
-    "description": "London’s Christmas lights become a magical escape for children in hospital London’s Christmas Lights Become a Magical Escape for Sick Children Thanks to Volunteer Cabbies London Cabbies Volunteer to Take Sick Children on a Tour of the City’s Christmas Lights For just a few hours, 28 London black cabs were transformed into festive sleighs as […]\nThe post London Cabbies Volunteer to Take Sick Children on Tour of the City’s Christmas Lights appeared first on Good News Network.",
+    "description": "For just a few hours, 28 London black cabs were transformed into festive sleighs as the drivers took sick children around the city to see its famous Christmas lights. Taxi drivers volunteered their time in mid-November to take young patients at Great Ormond Street Hospital (GOSH) and their families on a special sightseeing tour of […]\nThe post London Cabbies Volunteer to Take Sick Children on Tour of the City’s Christmas Lights appeared first on Good News Network.",
     "pubDate": "Mon, 30 Nov 2026 16:30:27 +0000",
     "source": "Good News Network",
     "sourceUrl": "https://www.goodnewsnetwork.org/london-cabbies-volunteer-to-take-sick-children-on-tour-of-the-citys-christmas-lights/",
@@ -221,42 +280,12 @@
     "positivityScore": 7
   },
   {
-    "title": "Two of World’s Largest Rice Producers Ban Toxic Pesticide Linked to Suicide",
-    "link": "https://www.goodnewsnetwork.org/2-of-the-worlds-largest-rice-producers-ban-toxic-pesticide-linked-to-suicide/",
-    "description": "The world’s largest and 3rd-largest rice producers have banned an agricultural pesticide linked with cell toxicity and suicide. The decision earned praise from the World Health Organization, which called it “momentous,” saying in a statement that 1 in 5 suicides globally are believed to be driven by ingestion of toxic pesticides. The chemical in question, […]\nThe post Two of World’s Largest Rice Producers Ban Toxic Pesticide Linked to Suicide appeared first on Good News Network.",
-    "pubDate": "Fri, 27 Nov 2026 20:00:43 +0000",
-    "source": "Good News Network",
-    "sourceUrl": "https://www.goodnewsnetwork.org/2-of-the-worlds-largest-rice-producers-ban-toxic-pesticide-linked-to-suicide/",
-    "category": "general",
-    "positivityScore": 7
-  },
-  {
-    "title": "Vending Machine Lets Anyone in the Country Volunteer to Distribute Aid to Homeless",
-    "link": "https://www.goodnewsnetwork.org/vending-machine-lets-anyone-in-the-country-volunteer-to-distribute-aid-to-homeless/",
-    "description": "In a viral video, a man and his dog walk up to what appears to be a red Amazon postal locker, but instead of pulling out a parcel, he pulls out a blanket, a meal, and a bag of dog food. The man was a homeless resident of Tulsa, Oklahoma, and the red kiosk wasn’t […]\nThe post Vending Machine Lets Anyone in the Country Volunteer to Distribute Aid to Homeless appeared first on Good News Network.",
-    "pubDate": "Fri, 27 Nov 2026 19:30:37 +0000",
-    "source": "Good News Network",
-    "sourceUrl": "https://www.goodnewsnetwork.org/vending-machine-lets-anyone-in-the-country-volunteer-to-distribute-aid-to-homeless/",
-    "category": "general",
-    "positivityScore": 7
-  },
-  {
-    "title": "Meet the Teen Whose Invention Will Prevent Kids with Autism from Getting Lost–Like He Did",
-    "link": "https://www.goodnewsnetwork.org/teen-who-got-lost-as-a-child-now-launchers-gps-tracker-for-autistic-children-who-wander/",
-    "description": "A teen who got lost as a 7-year-old has now built a GPS tracking device for preventing children with autism from wandering off, despite having no experience in manufacturing. The product received all of its fundraising money in just 14 hours through Kickstarter, emphasizing the desire to have such a tracker available on the market. […]\nThe post Meet the Teen Whose Invention Will Prevent Kids with Autism from Getting Lost–Like He Did appeared first on Good News Network.",
-    "pubDate": "Fri, 27 Nov 2026 16:30:13 +0000",
-    "source": "Good News Network",
-    "sourceUrl": "https://www.goodnewsnetwork.org/teen-who-got-lost-as-a-child-now-launchers-gps-tracker-for-autistic-children-who-wander/",
-    "category": "general",
-    "positivityScore": 7
-  },
-  {
-    "title": "Good News in History, November 27",
-    "link": "https://www.goodnewsnetwork.org/events061127/",
-    "description": "Happy Birthday to Bill Nye “The Science Guy” who turns 71 today. Nye, a science educator, comedian, and author is best known as the host of the PBS children’s science show, Bill Nye the Science Guy. Nye abandoned a career in mechanical engineering to pursue sketch comedy, writing and performing for the local sketch television […]\nThe post Good News in History, November 27 appeared first on Good News Network.",
-    "pubDate": "Fri, 27 Nov 2026 08:00:00 +0000",
-    "source": "Good News Network",
-    "sourceUrl": "https://www.goodnewsnetwork.org/events061127/",
+    "title": "Heat Insurance Pays Workers to Stay Home When Temperatures Spike",
+    "link": "https://reasonstobecheerful.world/heat-insurance-india-workers/",
+    "description": "In the summer of 2024, 53-year-old Suryaba Jadeja was struggling to work in the fields in the heat in Surendranagar, an arid district in Gujarat. “It was so hot, I found it almost impossible to work outdoors,” she says. A recent eye surgery made work even more uncomfortable. Then her...\nThe post Heat Insurance Pays Workers to Stay Home When Temperatures Spike appeared first on Reasons to be Cheerful.",
+    "pubDate": "Tue, 01 Dec 2026 08:00:51 +0000",
+    "source": "Reasons to be Cheerful",
+    "sourceUrl": "https://reasonstobecheerful.world/heat-insurance-india-workers/",
     "category": "general",
     "positivityScore": 7
   },
@@ -291,16 +320,6 @@
     "positivityScore": 7
   },
   {
-    "title": "Can Barbershops Turn Trust Into Better Health for Black Men?",
-    "link": "https://reasonstobecheerful.world/barbershops-black-men-hypertension-screenings/",
-    "description": "It is a Tuesday morning at Against Da Grain, a barbershop on a quiet street on Staten Island’s North Shore. Owner Sean White is rounding off a cut for a middle-aged Black man while another customer waits nearby. Around them, hairstylists work through a stream of clients; conversations move between...\nThe post Can Barbershops Turn Trust Into Better Health for Black Men? appeared first on Reasons to be Cheerful.",
-    "pubDate": "Mon, 16 Nov 2026 08:00:15 +0000",
-    "source": "Reasons to be Cheerful",
-    "sourceUrl": "https://reasonstobecheerful.world/barbershops-black-men-hypertension-screenings/",
-    "category": "general",
-    "positivityScore": 7
-  },
-  {
     "title": "The narwhal’s legendary “unicorn horn” holds a remarkable engineering secret",
     "link": "https://www.sciencedaily.com/releases/2026/11/261126063316.htm",
     "description": "The narwhal’s iconic spiral tusk, once prized in Europe as the horn of a mythical unicorn, conceals an extraordinary feat of natural engineering. Using advanced X-ray technology, an international team of scientists discovered that the tusk contains two intertwined microscopic spirals that twist in opposite directions.",
@@ -321,12 +340,42 @@
     "positivityScore": 6
   },
   {
+    "title": "New drug burns fat even on a diet packed with fat and sugar",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261130230713.htm",
+    "description": "Researchers have developed an experimental drug that keeps mice slim and healthy despite a lifelong diet rich in sugar and fat. The drug works by limiting magnesium transport into mitochondria, effectively releasing a hidden brake on metabolism and allowing cells to process fats and sugars more efficiently. The discovery could lead to new treatments for obesity, fatty liver disease, and related metabolic conditions.",
+    "pubDate": "Tue, 01 Dec 2026 07:56:20 EST",
+    "source": "Science Daily Health",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261130230713.htm",
+    "category": "health",
+    "positivityScore": 6
+  },
+  {
+    "title": "Scientists discover how Viagra may help stop cancer from spreading",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261130004245.htm",
+    "description": "Viagra may help prevent cancer from spreading by cutting off cancer cells’ access to cholesterol, a resource essential for forming new tumors in distant organs. Researchers also discovered that combining Viagra with statins may enhance this effect, with medical records revealing promising links to improved cancer survival.",
+    "pubDate": "Tue, 01 Dec 2026 05:21:03 EST",
+    "source": "Science Daily Health",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261130004245.htm",
+    "category": "health",
+    "positivityScore": 6
+  },
+  {
     "title": "Scientists challenge a Nobel Prize-winning theory of how we hear",
     "link": "https://www.sciencedaily.com/releases/2026/11/261130004227.htm",
     "description": "New research challenges a Nobel Prize-winning understanding of hearing, revealing that low-frequency sounds trigger synchronized vibrations across distant regions of the inner ear. The discovery could transform scientists’ understanding of how we process sound and lead to significant improvements in cochlear implant technology.",
     "pubDate": "Mon, 30 Nov 2026 07:34:53 EST",
     "source": "Science Daily Health",
     "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261130004227.htm",
+    "category": "health",
+    "positivityScore": 6
+  },
+  {
+    "title": "This common treatment for achilles tendon pain is no better than a placebo",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261128193131.htm",
+    "description": "A new clinical trial suggests that popular injections for persistent Achilles tendon pain may offer far less benefit than previously hoped. Researchers found no meaningful improvement in pain or disability compared with a placebo treatment after one year. Although corticosteroid injections provided some short-term relief, the benefits did not last.",
+    "pubDate": "Tue, 01 Dec 2026 22:55:12 EST",
+    "source": "Science Daily Health",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261128193131.htm",
     "category": "health",
     "positivityScore": 6
   },
@@ -341,13 +390,14 @@
     "positivityScore": 6
   },
   {
-    "title": "James Webb discovers a nearly pristine galaxy from 13 billion years ago",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261126063322.htm",
-    "description": "Astronomers have discovered an extraordinarily primitive galaxy from 13 billion years ago that may carry the chemical fingerprints of the universe’s first stars. The discovery could solve a decades-old mystery surrounding ancient galaxies near the Milky Way and reveal how the building blocks of life first spread across the cosmos.",
-    "pubDate": "Fri, 27 Nov 2026 20:30:16 EST",
-    "source": "Science Daily Top",
-    "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261126063322.htm",
-    "category": "science",
+    "title": "Volunteers get Ebola candidate vaccine in trial",
+    "link": "https://www.hurriyetdailynews.com/volunteers-get-ebola-candidate-vaccine-in-trial-230029",
+    "description": "Volunteers rolled up their sleeves in the Democratic Republic of Congo on Nov. 30 to receive a trial vaccine for Ebola that health authorities hope will be a breakthrough in the fight against the country’s spiraling epidemic.",
+    "pubDate": "2026-12-01T09:57:41Z",
+    "source": "Hurriyet Daily News",
+    "sourceUrl": "https://www.hurriyetdailynews.com/volunteers-get-ebola-candidate-vaccine-in-trial-230029",
+    "category": "health",
+    "author": null,
     "positivityScore": 6
   },
   {
@@ -362,17 +412,6 @@
     "positivityScore": 6
   },
   {
-    "title": "Energy reality with a blue Hill and a red White House",
-    "link": "https://wattsupwiththat.com/2026/11/28/energy-reality-with-a-blue-hill-and-a-red-white-house/",
-    "description": "The demand for energy of all kinds will keep growing. AI is not going away. EVs are not going away.\nThe post Energy reality with a blue Hill and a red White House appeared first on Watts Up With That?.",
-    "pubDate": "2026-11-29T02:07:00Z",
-    "source": "Wattsupwiththat.com",
-    "sourceUrl": "https://wattsupwiththat.com/2026/11/28/energy-reality-with-a-blue-hill-and-a-red-white-house/",
-    "category": "climate",
-    "author": "Guest Blogger",
-    "positivityScore": 6
-  },
-  {
     "title": "Why should African elephants be saved?",
     "link": "https://www.lifesciencesworld.com/why-should-african-elephants-be-saved/",
     "description": "Why Should African Elephants Be Saved? A Call to Conservation The African elephant is a keystone species vital for maintaining biodiversity and ecosystem health. It is essential to save them because their survival is intricately linked to the well-being of th…",
@@ -384,23 +423,12 @@
     "positivityScore": 6
   },
   {
-    "title": "Greek satellite success: Proven steps to achieve space goals",
-    "link": "https://blogdoandroid.com/greek-satellite-success/",
-    "description": "Greek satellite success highlights advancements in space technology and mission achievements.",
-    "pubDate": "2026-11-24T11:32:27Z",
-    "source": "Blogdoandroid.com",
-    "sourceUrl": "https://blogdoandroid.com/greek-satellite-success/",
-    "category": "people",
-    "author": "edward",
-    "positivityScore": 6
-  },
-  {
-    "title": "US energy projects are getting dirtier as House considers fast-track approvals",
-    "link": "https://www.theguardian.com/us-news/2026/nov/30/affordable-energy-projects-environment-gas-datacenters",
-    "description": "Bulk of projects awaiting grid connection are battery and solar – but planet-heating gas shows biggest recent growth\nThe largest rollback of US environmental laws in a generation will, proponents argue, unleash a barrage of new clean power that has been stuck in regulatory delays. But recently the mix of upcoming energy projects has changed – by getting dirtier and worse for the environment.\nA contentious permitting bill, already passed by the US Senate and set to be voted upon by the House of Representatives this week, aims to speed up the building of infrastructure ranging from solar farms to oil pipelines to datacenters by curtailing environmental reviews and severely curbing the ability of communities, judges and future administrations to halt any project.\n Continue reading...",
-    "pubDate": "Mon, 30 Nov 2026 17:00:01 GMT",
+    "title": "Ford to end car production in Germany after nearly a century",
+    "link": "https://www.theguardian.com/business/2026/dec/01/ford-end-german-car-production-cologne-plant-jobs",
+    "description": "US carmaker to shut Cologne plant with loss of 2,300 jobs amid Chinese competition and slowing EV transition\nFord is to end a 100-year history of producing cars in Germany with the closure of its Cologne plan that used to produce the Ford Fiesta.\nThe US carmaker had cut back production last year, citing weak demand for the electric Capri and the Ford Explorer SUV, but announced on Tuesday that it was closing the Cologne Niehl plant altogether in mid-2028, with the loss of 2,300 jobs.\n Continue reading...",
+    "pubDate": "Tue, 01 Dec 2026 12:52:57 GMT",
     "source": "The Guardian Environment",
-    "sourceUrl": "https://www.theguardian.com/us-news/2026/nov/30/affordable-energy-projects-environment-gas-datacenters",
+    "sourceUrl": "https://www.theguardian.com/business/2026/dec/01/ford-end-german-car-production-cologne-plant-jobs",
     "category": "climate",
     "positivityScore": 4
   },
@@ -465,6 +493,16 @@
     "positivityScore": 4
   },
   {
+    "title": "Why some keto diets fuel inflammation instead of fighting it",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261128193110.htm",
+    "description": "Not all ketogenic diets affect the body in the same way. Researchers discovered that certain saturated fats can trigger inflammation, while other types of fat tend to suppress it. The findings could resolve a longstanding mystery surrounding the conflicting health benefits and risks of ketogenic diets.",
+    "pubDate": "Tue, 01 Dec 2026 05:46:09 EST",
+    "source": "Science Daily Health",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261128193110.htm",
+    "category": "health",
+    "positivityScore": 4
+  },
+  {
     "title": "One of the most widely used food additives may trigger gut inflammation",
     "link": "https://www.sciencedaily.com/releases/2026/11/261128014312.htm",
     "description": "A common food additive found in countless everyday products may have a troubling effect on gut health. Scientists discovered that prolonged xanthan gum consumption in rats triggered colon inflammation, disrupted gut bacteria, and weakened the intestine’s protective barrier. The findings may help explain previous cases of severe intestinal disease in premature infants exposed to the thickener.",
@@ -505,6 +543,16 @@
     "positivityScore": 4
   },
   {
+    "title": "England's waste mountains are growing. Why are they so hard to stop?",
+    "link": "https://www.bbc.co.uk/news/articles/cwrkgljp7gezo?at_medium=RSS&at_campaign=rss",
+    "description": "Why is fly-tipping so widespread - and will the government’s pledges to tackle it make any difference?",
+    "pubDate": "Wed, 02 Dec 2026 01:19:35 GMT",
+    "source": "BBC Science",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cwrkgljp7gezo?at_medium=RSS&at_campaign=rss",
+    "category": "science",
+    "positivityScore": 4
+  },
+  {
     "title": "Musk's plan to send a million SpaceX data satellites into space approved",
     "link": "https://www.bbc.co.uk/news/articles/cwp836l8n1jgo?at_medium=RSS&at_campaign=rss",
     "description": "The Starmind constellation aims to be the most cost and energy-efficient way to meet the growing demand for AI computing power.",
@@ -535,124 +583,102 @@
     "positivityScore": 4
   },
   {
-    "title": "Governments Commit to Protecting Wildlife as Part of Climate Action at COP31",
-    "link": "https://goodmenproject.com/featured-content/governments-commit-to-protecting-wildlife-as-part-of-climate-action-at-cop31/",
-    "description": "25 countries from Africa, Europe, Latin America, the Caribbean, and the Pacific launch the wildlife for climate declaration\nThe post Governments Commit to Protecting Wildlife as Part of Climate Action at COP31 appeared first on The Good Men Project.",
-    "pubDate": "2026-11-29T23:00:51Z",
-    "source": "The Good Men Project",
-    "sourceUrl": "https://goodmenproject.com/featured-content/governments-commit-to-protecting-wildlife-as-part-of-climate-action-at-cop31/",
+    "title": "Zeta-Potential,…",
+    "link": "https://www.lewrockwell.com/2026/12/capt-randall/zeta-potential/",
+    "description": "I listen to “Rapture” occasionally as a reminder of the ‘80s. It gets my juices flowing, so must have Zeta Potential. Midwestern’s View Until A Midwestern Doctor began using the term Zeta Potential a few years ago, sounds cool eh, I hadn’t heard it? Electric …",
+    "pubDate": "2026-12-01T04:01:00Z",
+    "source": "Lewrockwell.com",
+    "sourceUrl": "https://www.lewrockwell.com/2026/12/capt-randall/zeta-potential/",
     "category": "science",
-    "author": "Victoria Evans",
+    "author": "Capt Randall",
     "positivityScore": 4
   },
   {
-    "title": "The Biological Foundations of Human Potential",
-    "link": "https://sourcesofinsight.com/biological-foundations-of-human-potential/",
-    "description": "Discover the eight biological foundations of human potential and how to support your energy, brain health, fitness, resilience and healthspan.\nThe post The Biological Foundations of Human Potential appeared first on Sources of Insight.",
-    "pubDate": "2026-11-29T16:48:06Z",
-    "source": "Sourcesofinsight.com",
-    "sourceUrl": "https://sourcesofinsight.com/biological-foundations-of-human-potential/",
-    "category": "science",
-    "author": "JD",
-    "positivityScore": 4
-  },
-  {
-    "title": "As chatbot Claude solves theorem that has stumped mathematicians for 170 years... how the AI mathocalypse could disrupt digital encryption codes that protect everything from bank payments to nuclear missiles",
-    "link": "https://www.dailymail.com/news/article-16331697/Chatbot-Claude-theorem-mathematicians-AI-digital-encryption-nuclear-missiles.html",
-    "description": "Levent Alpoge, a mathematician and researcher at artificial intelligence company Anthropic, announced that - with the help of Claude - he had proved the Riemann Hypothesis.",
-    "pubDate": "2026-11-30T00:40:40Z",
-    "source": "Dailymail.com",
-    "sourceUrl": "https://www.dailymail.com/news/article-16331697/Chatbot-Claude-theorem-mathematicians-AI-digital-encryption-nuclear-missiles.html",
-    "category": "health",
-    "author": "Tom Leonard",
-    "positivityScore": 4
-  },
-  {
-    "title": "'Bombshell' AI revelation many experts believe is being covered up. It's the maths problem that keeps everything from your bank account to nuclear codes safe. Now many say it's been solved... and could cause MELTDOWN",
-    "link": "https://www.dailymail.com/sciencetech/article-16330859/ai-meltdown-cyber-attack-banks-nuclear-codes.html",
-    "description": "It has been hailed as the Holy Grail of maths problems, the solution to which has eluded the finest minds in mathematics for nearly 170 years.",
-    "pubDate": "2026-11-29T17:07:17Z",
-    "source": "Dailymail.com",
-    "sourceUrl": "https://www.dailymail.com/sciencetech/article-16330859/ai-meltdown-cyber-attack-banks-nuclear-codes.html",
-    "category": "health",
-    "author": "From Tom Leonard",
-    "positivityScore": 4
-  },
-  {
-    "title": "Exercise Molecule L-BAIBA Restored Running and Calf Muscle in Diabetic Mice, but No Human Trials Exist",
-    "link": "https://www.medicaldaily.com/l-baiba-diabetes-muscle-mice-human-trials-481836",
-    "description": "L-BAIBA improved running, calf muscle mass, and fatigue resistance in mice with diet-induced diabetes. Researchers caution that no human trials have established its safety or effectiveness.",
-    "pubDate": "2026-11-29T14:07:09Z",
-    "source": "Medical Daily",
-    "sourceUrl": "https://www.medicaldaily.com/l-baiba-diabetes-muscle-mice-human-trials-481836",
-    "category": "health",
-    "author": "Joseph James",
-    "positivityScore": 4
-  },
-  {
-    "title": "The $2 tangy herb that could slash inflammation and keep you from catching the flu this winter",
-    "link": "https://www.dailymail.com/health/article-16327699/sorrel-inflammation-flu-benefits.html",
-    "description": "If you're looking to branch out from kale and spinach, a $2 tangy green can add flu-busting antioxidants and plant compounds to your diet, experts told the Daily Mail.",
-    "pubDate": "2026-11-29T12:47:31Z",
-    "source": "Dailymail.com",
-    "sourceUrl": "https://www.dailymail.com/health/article-16327699/sorrel-inflammation-flu-benefits.html",
-    "category": "health",
-    "author": "Erica Lamberg",
-    "positivityScore": 4
-  },
-  {
-    "title": "New drug 'DaraxoneRasib' against pancreatic cancer proves successful",
-    "link": "https://english.gossiplankanews.com/2026/11/new-drug-daraxonerasib-against.html",
-    "description": "Marking a critical milestone in the fight against deadly pancreatic cancer, a newly introduced drug has shown remarkable success in clinical trials. This new drug, named 'daraxonrasib', which is a daily pill, has been introduced by the lead physician who cond…",
-    "pubDate": "2026-11-29T12:30:38Z",
-    "source": "Gossiplankanews.com",
-    "sourceUrl": "https://english.gossiplankanews.com/2026/11/new-drug-daraxonerasib-against.html",
-    "category": "health",
-    "author": "Unknown",
-    "positivityScore": 4
-  },
-  {
-    "title": "Conservative and far-right parties win Spain's national election, defeating Sánchez",
-    "link": "https://www.thehindubusinessline.com/news/world/conservative-and-far-right-parties-win-spains-national-election-defeating-sanchez/article71759567.ece",
-    "description": "With 98% of the votes counted, the conservative Popular Party, or PP, and the far-right Vox party secured a combined total well over the threshold of 176 seats needed to form a government",
-    "pubDate": "2026-11-30T03:11:36Z",
-    "source": "BusinessLine",
-    "sourceUrl": "https://www.thehindubusinessline.com/news/world/conservative-and-far-right-parties-win-spains-national-election-defeating-sanchez/article71759567.ece",
-    "category": "climate",
-    "author": "AP- PTI",
-    "positivityScore": 4
-  },
-  {
-    "title": "Pilot study to assess electric cooking in solar-equipped homes",
-    "link": "https://timesofindia.indiatimes.com/city/goa/pilot-study-to-assess-electric-cooking-in-solar-equipped-homes/articleshow/136273367.cms",
-    "description": "Goa to pilot electric cooking in 60 rooftop-solar homes, tracking induction use, energy demand, net metering and grid impact to guide statewide rollout.",
-    "pubDate": "2026-11-29T17:52:29Z",
+    "title": "As rival Anthropic's researcher claims that Claude has solved world's most difficult Maths problem yet; Meta AI head Alexandr Wang says he is reminded of what his professor at MIT would have said",
+    "link": "https://timesofindia.indiatimes.com/technology/tech-news/as-rival-anthropics-researcher-claims-that-claude-has-solved-worlds-most-difficult-maths-problem-yet-meta-ai-head-alexandr-wang-says-he-is-reminded-of-what-his-professor-at-mit-would-have-said/articleshow/136312121.cms",
+    "description": "Alexandr Wang shed light on a purported breakthrough regarding the Riemann Hypothesis using Anthropic's Claude AI model, suggesting that we may be approaching a new era of superintelligence in AI research. He underscored the vital need for AI safety and align…",
+    "pubDate": "2026-12-01T03:03:16Z",
     "source": "The Times of India",
-    "sourceUrl": "https://timesofindia.indiatimes.com/city/goa/pilot-study-to-assess-electric-cooking-in-solar-equipped-homes/articleshow/136273367.cms",
-    "category": "climate",
-    "author": "Murari Shetye",
+    "sourceUrl": "https://timesofindia.indiatimes.com/technology/tech-news/as-rival-anthropics-researcher-claims-that-claude-has-solved-worlds-most-difficult-maths-problem-yet-meta-ai-head-alexandr-wang-says-he-is-reminded-of-what-his-professor-at-mit-would-have-said/articleshow/136312121.cms",
+    "category": "science",
+    "author": "TOI Tech Desk",
     "positivityScore": 4
   },
   {
-    "title": "Spain elections: voters come out in historic numbers, as right-wing bloc eyes victory",
-    "link": "https://www.dw.com/en/spain-elections-voters-come-out-in-historic-numbers-as-right-wing-bloc-eyes-victory/live-80088854",
-    "description": "Voter turnout shortly before polls closed reached 68%, surpassing the total turnout of the last election. The results could bring an end to Pedro Sanchez's center-left leadership. Spaniards came out in numbers to vote in snap election on Sunday\nOpinion polls …",
-    "pubDate": "2026-11-29T07:59:00Z",
-    "source": "DW (English)",
-    "sourceUrl": "https://www.dw.com/en/spain-elections-voters-come-out-in-historic-numbers-as-right-wing-bloc-eyes-victory/live-80088854",
-    "category": "climate",
-    "author": "Alex Berry, Roshni Majumdar",
+    "title": "Beating Antibiotic Resistance Takes New Policies, Not Just New Drugs",
+    "link": "https://goodmenproject.com/featured-content/beating-antibiotic-resistance-takes-new-policies-not-just-new-drugs/",
+    "description": "Drug-resistant infections require more than new antibiotics: experts call for sustainable drug-development funding, responsible antibiotic use, stronger infection prevention, and environmental protections.\nThe post Beating Antibiotic Resistance Takes New Poli…",
+    "pubDate": "2026-12-01T01:30:50Z",
+    "source": "The Good Men Project",
+    "sourceUrl": "https://goodmenproject.com/featured-content/beating-antibiotic-resistance-takes-new-policies-not-just-new-drugs/",
+    "category": "science",
+    "author": "Healthy Debate",
     "positivityScore": 4
   },
   {
-    "title": "Reductive Stress and Mitochondrial Dysfunction — The Hidden Link in Chronic Disease",
-    "link": "https://articles.mercola.com/sites/articles/archive/2026/11/30/reductive-stress-mitochondrial-dysfunction-chronic-disease.aspx",
-    "description": "Most people think chronic fatigue, brain fog, or sluggish recovery from stress, illness, or everyday exertion is just part of aging. But underneath those symptoms, there’s often a deeper breakdown happening — one that starts in your mitochondria, the tiny pow…",
-    "pubDate": "2026-11-30T00:00:00Z",
-    "source": "Mercola.com",
-    "sourceUrl": "https://articles.mercola.com/sites/articles/archive/2026/11/30/reductive-stress-mitochondrial-dysfunction-chronic-disease.aspx",
+    "title": "Seattle engineers produce the world’s first net-positive underwater geothermal electricity; they remotely operated a 3-tonne geothermal power plant installed a mile beneath the Pacific Ocean at an active volcano",
+    "link": "https://timesofindia.indiatimes.com/science/discovery/seattle-engineers-produce-the-worlds-first-net-positive-underwater-geothermal-electricity-they-remotely-operated-a-3-tonne-geothermal-power-plant-installed-a-mile-beneath-the-pacific-ocean-at-an-active-volcano/articleshow/136289729.cms",
+    "description": "Seattle engineers produce the world’s first net-positive underwater geothermal electricity; they remotely operated a 3-tonne geothermal power plant installed a mile beneath the Pacific Ocean at an active volcano",
+    "pubDate": "2026-11-30T18:56:50Z",
+    "source": "The Times of India",
+    "sourceUrl": "https://timesofindia.indiatimes.com/science/discovery/seattle-engineers-produce-the-worlds-first-net-positive-underwater-geothermal-electricity-they-remotely-operated-a-3-tonne-geothermal-power-plant-installed-a-mile-beneath-the-pacific-ocean-at-an-active-volcano/articleshow/136289729.cms",
+    "category": "science",
+    "author": "TOI Science Desk",
+    "positivityScore": 4
+  },
+  {
+    "title": "Elon Musk Said He ‘Heard’ Anthropic Cracked 2048-Bit RSA Encryption, But The Upcoming Paper’s Leaked Title Suggests Otherwise",
+    "link": "https://wccftech.com/elon-musk-said-he-heard-anthropic-cracked-2048-bit-rsa-encryption-but-the-upcoming-papers-leaked-title-suggests-otherwise/",
+    "description": "Rest assured, Anthropic is not about to break global digital trust or secure online communication this week. The leaked title of its upcoming paper confirms the breakthrough has nothing to do with 2048-bit RSA encryption, the standard that underpins web secur…",
+    "pubDate": "2026-11-30T16:32:59Z",
+    "source": "Wccftech",
+    "sourceUrl": "https://wccftech.com/elon-musk-said-he-heard-anthropic-cracked-2048-bit-rsa-encryption-but-the-upcoming-papers-leaked-title-suggests-otherwise/",
+    "category": "science",
+    "author": "Rohail Saleem",
+    "positivityScore": 4
+  },
+  {
+    "title": "Government explores direct soil application of green ammonia to cut urea imports",
+    "link": "https://m.economictimes.com/news/economy/agriculture/government-explores-direct-soil-application-of-green-ammonia-to-cut-urea-imports/articleshow/136326452.cms",
+    "description": "The New and Renewable Energy Ministry collaborates with the agricultural research department to promote the use of green ammonia. This initiative aims to reduce India's dependence on urea imports, which are significant for agriculture. Experiments on the dire…",
+    "pubDate": "2026-12-01T10:50:48Z",
+    "source": "Economictimes.com",
+    "sourceUrl": "https://m.economictimes.com/news/economy/agriculture/government-explores-direct-soil-application-of-green-ammonia-to-cut-urea-imports/articleshow/136326452.cms",
+    "category": "climate",
+    "author": "PTI",
+    "positivityScore": 4
+  },
+  {
+    "title": "Can distance duality violation save late-time solutions to the Hubble tension?",
+    "link": "https://link.aps.org/doi/10.1103/2nwh-4rmv",
+    "description": "The discrepancy between early- and late-Universe determinations of the Hubble constant may point to physics beyond $\\mathrm{\\ensuremath{\\Lambda}}\\mathrm{CDM}$ or to unaccounted for systematics. Numerous late-time modifications to the expansion history have be…",
+    "pubDate": "2026-12-01T10:00:00Z",
+    "source": "Aps.org",
+    "sourceUrl": "https://link.aps.org/doi/10.1103/2nwh-4rmv",
     "category": "wildlife",
-    "author": "Dr. Mercola",
+    "author": "Yashi Tiwari, Ujjwal Upadhyay, Shao-Jiang Wang, Vivian Poulin",
+    "positivityScore": 4
+  },
+  {
+    "title": "What is the story behind the dancing bears?",
+    "link": "https://www.lifesciencesworld.com/what-is-the-story-behind-the-dancing-bears/",
+    "description": "What is the Story Behind the Dancing Bears? The story behind dancing bears is a tragic one, involving the cruel exploitation of bears, often Romani bears, forced to perform tricks for entertainment, and thankfully now, a story of recovery and rescue by dedica…",
+    "pubDate": "2026-12-01T03:24:10Z",
+    "source": "Lifesciencesworld.com",
+    "sourceUrl": "https://www.lifesciencesworld.com/what-is-the-story-behind-the-dancing-bears/",
+    "category": "wildlife",
+    "author": "Ava Reynolds",
+    "positivityScore": 4
+  },
+  {
+    "title": "100-year-old botanist returns to field after 70 years to protect Lady's-mantle",
+    "link": "https://timesofindia.indiatimes.com/science/nature/a-100-year-old-botanist-returns-to-the-field-70-years-after-first-studying-britains-rarest-ladys-mantle-plants-joining-a-247440-project-to-protect-five-species/articleshow/136290446.cms",
+    "description": "A 100-year-old botanist has returned to the field to help protect five of Britain’s rarest Lady’s-mantle plants, 70 years after she first surveyed the",
+    "pubDate": "2026-12-01T01:30:00Z",
+    "source": "The Times of India",
+    "sourceUrl": "https://timesofindia.indiatimes.com/science/nature/a-100-year-old-botanist-returns-to-the-field-70-years-after-first-studying-britains-rarest-ladys-mantle-plants-joining-a-247440-project-to-protect-five-species/articleshow/136290446.cms",
+    "category": "wildlife",
+    "author": "TOI Science Desk",
     "positivityScore": 4
   },
   {
@@ -667,15 +693,25 @@
     "positivityScore": 4
   },
   {
-    "title": "Trump’s Imperialist Fantasy for Latin America Is Already Failing",
-    "link": "https://theintercept.com/2026/11/25/trump-latin-america-intervention-influence/",
-    "description": "Despite Hegseth’s victory lap, Trump’s “Donroe Doctrine” may already be on life support.\nThe post Trump’s Imperialist Fantasy for Latin America Is Already Failing appeared first on The Intercept.",
-    "pubDate": "2026-11-25T11:00:00Z",
-    "source": "The Intercept",
-    "sourceUrl": "https://theintercept.com/2026/11/25/trump-latin-america-intervention-influence/",
+    "title": "To Improve Children’s Mental Health, Start by Supporting Their Parents",
+    "link": "https://goodmenproject.com/featured-content/to-improve-childrens-mental-health-start-by-supporting-their-parents-2/",
+    "description": "Hasan and Malcolm Davis challenge national myths by bringing some little-known historical figures into the America 250 conversation.\nThe post To Improve Children’s Mental Health, Start by Supporting Their Parents appeared first on The Good Men Project.",
+    "pubDate": "2026-12-01T05:00:21Z",
+    "source": "The Good Men Project",
+    "sourceUrl": "https://goodmenproject.com/featured-content/to-improve-childrens-mental-health-start-by-supporting-their-parents-2/",
     "category": "people",
-    "author": "Sam Carliner",
+    "author": "The Daily Yonder",
     "positivityScore": 4
+  },
+  {
+    "title": "US House advances Trump-backed energy permitting bill",
+    "link": "https://www.theguardian.com/us-news/2026/dec/01/baaja-house-democrats-jeffries",
+    "description": "Lawmakers vote 213-210 to open debate on Baaja, meaning vote on bill’s passage could come later on Tuesday\n\nUS politics live – latest updates\n\nWhat to know about the US permitting bill, from datacenters to Trump’s arch\n\nThe Republican-controlled ⁠House of Representatives ⁠on Tuesday advanced ⁠legislation ​to overhaul federal permitting ⁠of big energy and infrastructure ⁠projects, putting ​the ‌sweeping bill ‌a step closer ‌to becoming law.\nHouse lawmakers voted 213-210 to open debate ‌on the Bipartisan American Affordability ​and Jobs Act (Bajaa), a procedural step that ⁠paves the ​way for ​a ​vote on ​final ‌passage that ​could come ​as soon as late on Tuesday.\n Continue reading...",
+    "pubDate": "Tue, 01 Dec 2026 20:09:20 GMT",
+    "source": "The Guardian Environment",
+    "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/01/baaja-house-democrats-jeffries",
+    "category": "climate",
+    "positivityScore": 2
   },
   {
     "title": "The detonation of 10,000lbs of lead in Iowa reveals the rot in American politics | Francine Prose",
@@ -684,26 +720,6 @@
     "pubDate": "Mon, 30 Nov 2026 19:00:01 GMT",
     "source": "The Guardian Environment",
     "sourceUrl": "https://www.theguardian.com/commentisfree/2026/nov/30/iowa-lead-bomb-politics-opinion",
-    "category": "climate",
-    "positivityScore": 2
-  },
-  {
-    "title": "Gas giant releases millions of kilograms of carcinogenic air pollutant into atmosphere near Darwin",
-    "link": "https://www.theguardian.com/environment/2026/dec/01/gas-giant-releases-millions-of-kilograms-of-carcinogenic-air-pollutant-into-atmosphere-near-darwin",
-    "description": "Equipment designed to stop benzene from being released from Inpex liquefied natural gas plant was switched off, analysis finds\n\nGet our breaking news email, free app or daily news podcast\n\nMillions of kilograms of a carcinogenic air pollutant have been released untreated into the atmosphere near Darwin by the oil and gas giant Inpex, according to new analysis by the advocacy group Climate Integrity.\nThe report found that equipment designed to stop benzene and other toxic waste gases from being released from Inpex’s Ichthys liquefied natural gas (LNG) plant was switched off more than half the time during gas processing over a seven-year period.\n Continue reading...",
-    "pubDate": "Mon, 30 Nov 2026 22:00:05 GMT",
-    "source": "The Guardian Environment",
-    "sourceUrl": "https://www.theguardian.com/environment/2026/dec/01/gas-giant-releases-millions-of-kilograms-of-carcinogenic-air-pollutant-into-atmosphere-near-darwin",
-    "category": "climate",
-    "positivityScore": 2
-  },
-  {
-    "title": "Wilson government needs to plug 500-megawatt power shortfall by mid-2029, energy market operator says",
-    "link": "https://www.theguardian.com/environment/2026/dec/01/jess-wilson-coalition-victoria-energy-power-supply-shortage",
-    "description": "Outlook shows Victoria will be hit by energy supply gaps a year earlier than expected, partly due to Snowy 2.0 delays\n\nGet our breaking news email, free app or daily news podcast\n\nThe newly elected Wilson government will need to ensure more than 500 megawatts of power generation capacity is built in Victoria by June 2029 to avoid electricity shortfalls, according to the Australian Energy Market Operator (Aemo).\nAn Aemo update on Tuesday forecast potential electricity supply gaps in Victoria and New South Wales from 2029 – a year earlier than the operator expected in an assessment three months ago – after confirmation the federal government’s troubled Snowy 2.0 pumped hydro would be completed later than promised.\n Continue reading...",
-    "pubDate": "Mon, 30 Nov 2026 13:01:53 GMT",
-    "source": "The Guardian Environment",
-    "sourceUrl": "https://www.theguardian.com/environment/2026/dec/01/jess-wilson-coalition-victoria-energy-power-supply-shortage",
     "category": "climate",
     "positivityScore": 2
   },
@@ -734,16 +750,6 @@
     "pubDate": "Sun, 22 Nov 2026 22:54:27 EST",
     "source": "Science Daily Environment",
     "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261122060343.htm",
-    "category": "climate",
-    "positivityScore": 2
-  },
-  {
-    "title": "Archaeologists reveal a powerful Iron Age king may have been a woman",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261122060338.htm",
-    "description": "Archaeologists have uncovered evidence that Verica, the Iron Age ruler whose exile helped trigger Rome’s invasion of Britain in AD 43, was actually a woman. The discovery challenges centuries of historical assumptions and suggests that a largely forgotten female leader may have changed the course of British history.",
-    "pubDate": "Mon, 23 Nov 2026 00:30:23 EST",
-    "source": "Science Daily Environment",
-    "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261122060338.htm",
     "category": "climate",
     "positivityScore": 2
   },
@@ -808,6 +814,16 @@
     "positivityScore": 2
   },
   {
+    "title": "A hidden cost of weight-loss drugs may have a surprisingly simple solution",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261128193128.htm",
+    "description": "Combining the popular weight-loss drug tirzepatide with resistance training can significantly reduce lean tissue loss while actually increasing muscle strength. The landmark study suggests that lifting weights could be key to unlocking healthier, more functional weight loss.",
+    "pubDate": "Tue, 01 Dec 2026 19:31:53 EST",
+    "source": "Science Daily Health",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261128193128.htm",
+    "category": "health",
+    "positivityScore": 2
+  },
+  {
     "title": "Night owls face a 70% higher risk of early retirement due to poor health",
     "link": "https://www.sciencedaily.com/releases/2026/11/261128014308.htm",
     "description": "Night owls may face a significantly higher risk of being forced into early retirement due to poor health. A 12-year Finnish study found that people who naturally preferred staying up late were 70% more likely to receive a disability pension than morning people. Researchers suspect that disruptions to the body's internal clock, sleep problems, and unhealthy lifestyle habits may contribute to this increased risk.",
@@ -828,22 +844,12 @@
     "positivityScore": 2
   },
   {
-    "title": "Yale scientists may have found a shortcut to the anti-aging benefits of eating less",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm",
-    "description": "Yale researchers have discovered that moderate calorie restriction reduces an immune protein linked to aging and chronic inflammation, apparently independently of weight loss. Blocking this protein could potentially mimic some of the benefits of eating less and help people stay healthier for longer.",
-    "pubDate": "Sat, 28 Nov 2026 08:44:12 EST",
-    "source": "Science Daily Health",
-    "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm",
-    "category": "health",
-    "positivityScore": 2
-  },
-  {
-    "title": "A single injection could lubricate joints and fight osteoarthritis for weeks",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261128010154.htm",
-    "description": "Researchers at the University at Buffalo have developed an innovative injectable hydrogel that could transform the treatment of osteoarthritis by simultaneously lubricating damaged joints and delivering medication for weeks at a time. After a single injection, the liquid transforms into a slippery, semi-solid gel at body temperature, creating a reservoir that gradually releases therapeutic compounds directly into the joint.",
-    "pubDate": "Sun, 29 Nov 2026 08:26:57 EST",
-    "source": "Science Daily Health",
-    "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261128010154.htm",
+    "title": "600 years of collective happiness research points to one surprisingly simple secret",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
+    "description": "Drawing on 600 years of collective research, leading happiness scientists have identified strong personal relationships as one of the most powerful ingredients of a happy life. Their findings suggest that happiness can be cultivated through meaningful activities, gratitude, generosity, and conscious everyday choices.",
+    "pubDate": "Mon, 30 Nov 2026 07:25:06 EST",
+    "source": "Science Daily Mind",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
     "category": "health",
     "positivityScore": 2
   },
@@ -852,28 +858,8 @@
     "link": "https://www.sciencedaily.com/releases/2026/11/261127203622.htm",
     "description": "Brain scans taken during movie viewing revealed that people with and without autism process the same scenes surprisingly similarly on average, but individual responses vary much more among those with autism. The findings suggest that the key to better understanding autism may lie in individual brain differences rather than broad group comparisons.",
     "pubDate": "Sat, 28 Nov 2026 18:51:04 EST",
-    "source": "Science Daily Health",
-    "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261127203622.htm",
-    "category": "health",
-    "positivityScore": 2
-  },
-  {
-    "title": "MIT scientists discover a hidden switch that helps colon cancer spread",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261126063326.htm",
-    "description": "Scientists have discovered a hidden biological pathway that allows colon cancer to spread and found that a high-fat diet can amplify its activity in mice. Blocking this pathway could offer a powerful new strategy for preventing potentially deadly metastasis.",
-    "pubDate": "Sat, 28 Nov 2026 08:20:15 EST",
-    "source": "Science Daily Health",
-    "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261126063326.htm",
-    "category": "health",
-    "positivityScore": 2
-  },
-  {
-    "title": "600 years of collective happiness research points to one surprisingly simple secret",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
-    "description": "Drawing on 600 years of collective research, leading happiness scientists have identified strong personal relationships as one of the most powerful ingredients of a happy life. Their findings suggest that happiness can be cultivated through meaningful activities, gratitude, generosity, and conscious everyday choices.",
-    "pubDate": "Mon, 30 Nov 2026 07:25:06 EST",
     "source": "Science Daily Mind",
-    "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261127203622.htm",
     "category": "health",
     "positivityScore": 2
   },
@@ -928,6 +914,26 @@
     "positivityScore": 2
   },
   {
+    "title": "Corrections to the scientific record need to be meaningful and timely, but not rushed",
+    "link": "https://www.nature.com/articles/d41586-026-03892-5",
+    "description": "",
+    "pubDate": "2026-12-02T00:00:00.000Z",
+    "source": "Nature",
+    "sourceUrl": "https://www.nature.com/articles/d41586-026-03892-5",
+    "category": "science",
+    "positivityScore": 2
+  },
+  {
+    "title": "Protected areas must take future ecosystem change into account",
+    "link": "https://www.nature.com/articles/d41586-026-03909-z",
+    "description": "",
+    "pubDate": "2026-12-01T00:00:00.000Z",
+    "source": "Nature",
+    "sourceUrl": "https://www.nature.com/articles/d41586-026-03909-z",
+    "category": "science",
+    "positivityScore": 2
+  },
+  {
     "title": "How gaps in biology’s ‘infinite library’ inspired Frances Arnold’s winning work",
     "link": "https://www.nature.com/articles/d41586-026-03883-6",
     "description": "",
@@ -948,72 +954,62 @@
     "positivityScore": 2
   },
   {
-    "title": "Want your research cited in patents? Publishing open access increases your chances",
-    "link": "https://www.nature.com/articles/d41586-026-03754-0",
-    "description": "",
-    "pubDate": "2026-11-27T00:00:00.000Z",
-    "source": "Nature",
-    "sourceUrl": "https://www.nature.com/articles/d41586-026-03754-0",
+    "title": "I was rescued by boat but heavy rain ruined my car",
+    "link": "https://www.bbc.co.uk/news/videos/cm1j69r7l102o?at_medium=RSS&at_campaign=rss",
+    "description": "Ryan Nimmo was one of nearly 200 people who had to be rescued on Monday afternoon when water levels rose to about 6ft (1.8m) at Queen's Drive Retail Park in Kilmarnock.",
+    "pubDate": "Tue, 01 Dec 2026 15:28:54 GMT",
+    "source": "BBC Science",
+    "sourceUrl": "https://www.bbc.co.uk/news/videos/cm1j69r7l102o?at_medium=RSS&at_campaign=rss",
     "category": "science",
     "positivityScore": 2
   },
   {
-    "title": "Nearly 200 rescued from flooded retail park as rain sweeps across Scotland ",
+    "title": "Shoppers and staff rescued from flooded retail park",
+    "link": "https://www.bbc.co.uk/news/videos/c6rrgk550yn2o?at_medium=RSS&at_campaign=rss",
+    "description": "Shoppers had to be rescued from Queens Drive Retail Park in Kilmarnock after severe flooding.",
+    "pubDate": "Tue, 01 Dec 2026 12:08:11 GMT",
+    "source": "BBC Science",
+    "sourceUrl": "https://www.bbc.co.uk/news/videos/c6rrgk550yn2o?at_medium=RSS&at_campaign=rss",
+    "category": "science",
+    "positivityScore": 2
+  },
+  {
+    "title": "Nearly 200 rescued from flooded retail park as rain disruption continues ",
     "link": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss",
-    "description": "Firefighters used inflatable boats to ferry dozens of people to safety after they were stranded at the Queen's Drive Retail Park in Kilmarnock.",
-    "pubDate": "Mon, 30 Nov 2026 22:53:20 GMT",
+    "description": "Roads and rail remain disrupted across parts of Scotland after a day of torrential rain and flooding.",
+    "pubDate": "Tue, 01 Dec 2026 10:56:33 GMT",
     "source": "BBC Science",
     "sourceUrl": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss",
     "category": "science",
     "positivityScore": 2
   },
   {
-    "title": "Hundreds of thousands still without power a day after US slammed with Thanksgiving storms",
-    "link": "https://www.bbc.co.uk/news/articles/cre3dj5n7dpwo?at_medium=RSS&at_campaign=rss",
-    "description": "Pennsylvania and neighbouring states remained badly affected on Friday after both coasts were lashed with wind and rain.",
-    "pubDate": "Sat, 28 Nov 2026 01:55:33 GMT",
+    "title": "Chalk streams set to be restored as part of project",
+    "link": "https://www.bbc.co.uk/news/articles/cm2d9rzy5wnjo?at_medium=RSS&at_campaign=rss",
+    "description": "More than £150,000 is being spent by a city council.",
+    "pubDate": "Tue, 01 Dec 2026 06:22:38 GMT",
     "source": "BBC Science",
-    "sourceUrl": "https://www.bbc.co.uk/news/articles/cre3dj5n7dpwo?at_medium=RSS&at_campaign=rss",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cm2d9rzy5wnjo?at_medium=RSS&at_campaign=rss",
     "category": "science",
     "positivityScore": 2
   },
   {
-    "title": "Scientist, 100, protects rare plant 70 years on",
-    "link": "https://www.bbc.co.uk/news/articles/c6vg2vw4mee9o?at_medium=RSS&at_campaign=rss",
-    "description": "Teams are working to survey and conserve rare species of \nLady's mantle in Teesdale and Weardale.",
-    "pubDate": "Mon, 30 Nov 2026 06:09:29 GMT",
+    "title": "London council raises fly-tipping fines to £5k",
+    "link": "https://www.bbc.co.uk/news/articles/cmqlq9zpv64zo?at_medium=RSS&at_campaign=rss",
+    "description": "Brent is the latest London council to increase fines for littering and fly-tipping.",
+    "pubDate": "Tue, 01 Dec 2026 06:12:52 GMT",
     "source": "BBC Science",
-    "sourceUrl": "https://www.bbc.co.uk/news/articles/c6vg2vw4mee9o?at_medium=RSS&at_campaign=rss",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cmqlq9zpv64zo?at_medium=RSS&at_campaign=rss",
     "category": "science",
     "positivityScore": 2
   },
   {
-    "title": "Nature chiefs to 'remove barriers' for jobseekers",
-    "link": "https://www.bbc.co.uk/news/articles/ck4gn0y44gqqo?at_medium=RSS&at_campaign=rss",
-    "description": "Dozens of young people are to be helped gain skills in climate and conservation roles.",
-    "pubDate": "Mon, 30 Nov 2026 06:05:48 GMT",
+    "title": "Fireball steals the show during Thanksgiving drone display in Indiana",
+    "link": "https://www.bbc.co.uk/news/videos/c6n4e3yypylxo?at_medium=RSS&at_campaign=rss",
+    "description": "The glowing object was captured on video as holiday-themed drones illuminated the night sky.",
+    "pubDate": "Thu, 26 Nov 2026 16:18:30 GMT",
     "source": "BBC Science",
-    "sourceUrl": "https://www.bbc.co.uk/news/articles/ck4gn0y44gqqo?at_medium=RSS&at_campaign=rss",
-    "category": "science",
-    "positivityScore": 2
-  },
-  {
-    "title": "Funds to help build plan for woodland protection",
-    "link": "https://www.bbc.co.uk/news/articles/cklyl3p336pgo?at_medium=RSS&at_campaign=rss",
-    "description": "The scheme will \"bring partners and communities together\" in the Surrey Hills National Landscape.",
-    "pubDate": "Mon, 30 Nov 2026 06:03:59 GMT",
-    "source": "BBC Science",
-    "sourceUrl": "https://www.bbc.co.uk/news/articles/cklyl3p336pgo?at_medium=RSS&at_campaign=rss",
-    "category": "science",
-    "positivityScore": 2
-  },
-  {
-    "title": "Blue Planet III shows thriving bluefin tuna",
-    "link": "https://www.bbc.co.uk/news/videos/cmewvnnwrrwxo?at_medium=RSS&at_campaign=rss",
-    "description": "Marine scientist says it \"doesn't get better\" than advising the Blue Planet III team.",
-    "pubDate": "Sun, 29 Nov 2026 12:31:23 GMT",
-    "source": "BBC Science",
-    "sourceUrl": "https://www.bbc.co.uk/news/videos/cmewvnnwrrwxo?at_medium=RSS&at_campaign=rss",
+    "sourceUrl": "https://www.bbc.co.uk/news/videos/c6n4e3yypylxo?at_medium=RSS&at_campaign=rss",
     "category": "science",
     "positivityScore": 2
   }
