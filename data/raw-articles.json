@@ -110,16 +110,6 @@
     "positivityScore": 9
   },
   {
-    "title": "The Portlanders Turning Rescued Food Into Restaurant-Quality Meals",
-    "link": "https://reasonstobecheerful.world/portland-urban-gleaners/",
-    "description": "It’s a Tuesday morning in early October and chef Bradley Cohen, 49, is trying to improvise a meal from a hotel pan full of pork loins. He pulls a crate of fresh kale and zucchini from the walk-in, noting the date it was brought in (Sunday), and says he’ll probably...\nThe post The Portlanders Turning Rescued Food Into Restaurant-Quality Meals appeared first on Reasons to be Cheerful.",
-    "pubDate": "Thu, 26 Nov 2026 08:00:37 +0000",
-    "source": "Reasons to be Cheerful",
-    "sourceUrl": "https://reasonstobecheerful.world/portland-urban-gleaners/",
-    "category": "general",
-    "positivityScore": 9
-  },
-  {
     "title": "Scientists grow potatoes in simulated Moon soil with remarkable results",
     "link": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
     "description": "Future astronauts could grow their own potatoes on the Moon using little more than lunar soil and recycled organic waste. NASA-funded researchers discovered that adding 30% vermicompost to simulated lunar soil allowed potatoes to grow just as successfully as those cultivated in Earth soil. The potatoes maintained their nutritional quality and showed no significant increase in naturally occurring toxins.",
@@ -127,6 +117,16 @@
     "source": "Science Daily Environment",
     "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
     "category": "climate",
+    "positivityScore": 8
+  },
+  {
+    "title": "A simple pill could dramatically improve recovery after a stroke",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261209060232.htm",
+    "description": "A major clinical trial found that the oral drug edaravone significantly improved stroke recovery by helping protect the brain from oxidative damage. Nearly two-thirds of treated patients experienced little or no disability after 90 days, compared with fewer than half of those receiving a placebo.",
+    "pubDate": "Fri, 11 Dec 2026 07:20:30 EST",
+    "source": "Science Daily Health",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261209060232.htm",
+    "category": "health",
     "positivityScore": 8
   },
   {
@@ -140,26 +140,6 @@
     "positivityScore": 8
   },
   {
-    "title": "Otters returning to Welsh rivers after 50 years",
-    "link": "https://www.bbc.co.uk/news/videos/cwx2e37m525lo?at_medium=RSS&at_campaign=rss",
-    "description": "Recovery is driven by legal protections, reduced pollution and wider conservation, an environmental body says.",
-    "pubDate": "Mon, 07 Dec 2026 10:51:08 GMT",
-    "source": "BBC Science",
-    "sourceUrl": "https://www.bbc.co.uk/news/videos/cwx2e37m525lo?at_medium=RSS&at_campaign=rss",
-    "category": "science",
-    "positivityScore": 8
-  },
-  {
-    "title": "Astronomers may have finally solved a 50-year-old mystery of the Sun",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261207182448.htm",
-    "description": "Scientists have discovered that hidden sound waves may help explain why the Sun’s outer atmosphere becomes mysteriously hotter farther from its surface. These waves appear to work alongside magnetic waves like a two-stage rocket, heating and launching the solar wind into space at extraordinary speeds.",
-    "pubDate": "Tue, 08 Dec 2026 22:53:33 EST",
-    "source": "Science Daily Top",
-    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261207182448.htm",
-    "category": "science",
-    "positivityScore": 8
-  },
-  {
     "title": "Scientists discover something unexpected in 1,000-year-old melon seeds",
     "link": "https://www.sciencedaily.com/releases/2026/11/261128014306.htm",
     "description": "Ancient melon seeds recovered from a medieval Chinese port reveal that melons grown centuries ago were likely far less sweet than modern varieties and originated in South Asia. Their jade-green flesh also hints at a remarkable connection between the evolution of crops and ancient Chinese artistic traditions.",
@@ -170,14 +150,14 @@
     "positivityScore": 8
   },
   {
-    "title": "Discovery of toxic buildup outside the brain opens new path for treatment of Parkinson’s",
-    "link": "https://theconversation.com/discovery-of-toxic-buildup-outside-the-brain-opens-new-path-for-treatment-of-parkinsons-297479",
-    "description": "Drugs targeting a toxic protein in the protective layer around the brain of people with Parkinson’s could improve waste clearance and reduce inflammation.",
-    "pubDate": "2026-12-09T18:23:31Z",
-    "source": "The Conversation Africa",
-    "sourceUrl": "https://theconversation.com/discovery-of-toxic-buildup-outside-the-brain-opens-new-path-for-treatment-of-parkinsons-297479",
+    "title": "Talvey Wins Two FDA Approvals for Relapsed Myeloma as Combination Regimens Cut Progression Risk by Up to 72%",
+    "link": "https://www.medicaldaily.com/talvey-fda-approval-relapsed-myeloma-monumental-3-482291",
+    "description": "The FDA approved Talvey combinations for relapsed multiple myeloma after one prior treatment and granted full approval for Talvey alone after four therapies, based on improved progression-free survival.",
+    "pubDate": "2026-12-11T04:45:11Z",
+    "source": "Medical Daily",
+    "sourceUrl": "https://www.medicaldaily.com/talvey-fda-approval-relapsed-myeloma-monumental-3-482291",
     "category": "health",
-    "author": "Taylor Stevenson",
+    "author": "Cole Mercer",
     "positivityScore": 8
   },
   {
@@ -381,6 +361,17 @@
     "positivityScore": 6
   },
   {
+    "title": "5 record-breaking solar projects in Canada",
+    "link": "https://www.cbc.ca/news/climate/what-on-earth-solar-records-9.7455464",
+    "description": "In this issue of our environmental newsletter, we see some of the biggest solar projects of their kind in Canada and beyond, check out the winter forecast across Canada and learn why EV sales are breaking records even in Alberta.",
+    "pubDate": "2026-12-10T19:00:00Z",
+    "source": "CBC News",
+    "sourceUrl": "https://www.cbc.ca/news/climate/what-on-earth-solar-records-9.7455464",
+    "category": "climate",
+    "author": null,
+    "positivityScore": 6
+  },
+  {
     "title": "GenusPlus Shares Climb Nearly 6% as Power Grid Contractor Extends Rebound From October Sell-Off on Energy Boom",
     "link": "https://www.ibtimes.com.au/genusplus-shares-rise-infrastructure-stocks-recover-1880202",
     "description": "GenusPlus shares gained nearly 6% without a new company announcement, extending their recovery as investors weighed strong earnings, infrastructure demand and expectations for continued growth.",
@@ -389,6 +380,17 @@
     "sourceUrl": "https://www.ibtimes.com.au/genusplus-shares-rise-infrastructure-stocks-recover-1880202",
     "category": "climate",
     "author": "Mike Claire",
+    "positivityScore": 6
+  },
+  {
+    "title": "Targeting venom metalloproteinases and phospholipase A2 improves muscle repair following Bitis arietans venom-induced myonecrosis",
+    "link": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014923",
+    "description": "Author summary Bitis arietans venom can cause severe skeletal muscle injury, persistent fibrosis, and long-term functional impairment. Although antivenom remains the primary treatment, its ability to prevent myonecrosis and its consequences is clinically limi…",
+    "pubDate": "2026-12-10T14:00:00Z",
+    "source": "Plos.org",
+    "sourceUrl": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014923",
+    "category": "wildlife",
+    "author": "Sodiq Adeyemi, Mustafa Al-Asady, Robert Mitchell, Jarred Williams, José R. Almeida, Ketan Patel",
     "positivityScore": 6
   },
   {
@@ -403,23 +405,22 @@
     "positivityScore": 6
   },
   {
-    "title": "Brunello Cucinelli on Rodeo Drive Flagship, Hollywood Friends",
-    "link": "https://wwd.com/business-news/retail/brunello-cucinelli-rodeo-drive-flagship-hollywood-friends-1239486766/",
-    "description": "Brunello Cucinelli marks the relocation of his Rodeo Drive flagship and discussed the Italian luxury house's growing success in the U.S. market.",
-    "pubDate": "2026-12-10T05:01:00Z",
-    "source": "WWD",
-    "sourceUrl": "https://wwd.com/business-news/retail/brunello-cucinelli-rodeo-drive-flagship-hollywood-friends-1239486766/",
-    "category": "people",
-    "author": "Luisa Zargani",
-    "positivityScore": 6
-  },
-  {
     "title": "This nut could survive anything. Why are its crops coming up empty in California?",
     "link": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/09/pistachio-trees-struggling-california",
     "description": "For decades, pistachios seemed particularly well suited to the US state. Now growers are confronting an agricultural puzzle with no easy answers\n“Blank, blank, blank, blank, blank.”\nRichard Matoian has grabbed a pair of hand clippers and is slicing open pistachios, one after another, in his orchard on the west side of Fresno, California. The crop is still ripening but each nut on the first tree reveals the same dismal surprise: nothing’s inside. No fruit, no meat, just an empty shell.\n Continue reading...",
     "pubDate": "Thu, 10 Dec 2026 15:00:31 GMT",
     "source": "The Guardian Environment",
     "sourceUrl": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/09/pistachio-trees-struggling-california",
+    "category": "climate",
+    "positivityScore": 4
+  },
+  {
+    "title": "Bird that has fathered up to 70 chicks becomes oldest tit on record in UK",
+    "link": "https://www.theguardian.com/environment/2026/dec/11/marsh-tit-bird-becomes-oldest-tit-on-record-uk",
+    "description": "Marsh tit, last seen at Monks Wood national nature reserve last week, is nearly 12 years old and has had 10 mates\nA marsh tit that has had 10 mates and may have fathered up to 70 chicks has become the oldest bird of any tit species recorded in Britain.\nThe male, aged 11 years and seven months, was last seen on 1 December in the Monks Wood national nature reserve in Cambridgeshire, where researchers first ringed him as a juvenile in 2015.\n Continue reading...",
+    "pubDate": "Fri, 11 Dec 2026 16:00:10 GMT",
+    "source": "The Guardian Environment",
+    "sourceUrl": "https://www.theguardian.com/environment/2026/dec/11/marsh-tit-bird-becomes-oldest-tit-on-record-uk",
     "category": "climate",
     "positivityScore": 4
   },
@@ -484,12 +485,22 @@
     "positivityScore": 4
   },
   {
-    "title": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm",
-    "description": "Researchers have uncovered a troubling link between glucosamine, a popular joint health supplement, and a 25% higher likelihood of progressing from mild cognitive impairment to dementia. The findings point to a hidden metabolic dysfunction that may contribute to Alzheimer’s progression and could offer a new target for treatment.",
-    "pubDate": "Fri, 04 Dec 2026 13:28:02 EST",
+    "title": "Intermittent fasting completely reverses diabetes in mice, even on a high-fat diet",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261209060235.htm",
+    "description": "Intermittent fasting completely reversed diabetes in mice, even when they continued eating a high-fat diet. University of Michigan researchers found that extended breaks between meals allowed stressed pancreatic cells to recover and improve their ability to store and release insulin. Remarkably, these benefits occurred without additional calorie reduction or weight loss compared with a continuously fed group.",
+    "pubDate": "Fri, 11 Dec 2026 07:32:24 EST",
     "source": "Science Daily Health",
-    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261209060235.htm",
+    "category": "health",
+    "positivityScore": 4
+  },
+  {
+    "title": "AI beats humans at creative writing but has one surprising weakness",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm",
+    "description": "Scientists have discovered that humans and AI bring surprisingly complementary strengths to creative tasks, with AI boosting imagination and humans preserving diversity. Working together, they achieved a balance of creativity and originality that neither could match independently.",
+    "pubDate": "Fri, 11 Dec 2026 07:54:29 EST",
+    "source": "Science Daily Mind",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm",
     "category": "health",
     "positivityScore": 4
   },
@@ -514,32 +525,12 @@
     "positivityScore": 4
   },
   {
-    "title": "Yale scientists develop brain-computer interface that lets you play video games with your mind",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm",
-    "description": "Yale researchers have developed a technology that lets people control video games with their minds in less than an hour of training. The breakthrough works by tapping into the brain’s natural activity patterns, dramatically accelerating learning compared with approaches that work against them. Scientists also discovered that the brain reorganizes itself as users master the technology.",
-    "pubDate": "Wed, 02 Dec 2026 06:57:59 EST",
-    "source": "Science Daily Mind",
-    "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm",
-    "category": "health",
-    "positivityScore": 4
-  },
-  {
     "title": "What the world’s fastest growing bacteria are teaching biologists about evolution",
     "link": "https://www.nature.com/articles/d41586-026-04030-x",
     "description": "",
     "pubDate": "2026-12-10T00:00:00.000Z",
     "source": "Nature",
     "sourceUrl": "https://www.nature.com/articles/d41586-026-04030-x",
-    "category": "science",
-    "positivityScore": 4
-  },
-  {
-    "title": "Humanoid robots have achieved a surgical first — what comes next?",
-    "link": "https://www.nature.com/articles/d41586-026-03786-6",
-    "description": "",
-    "pubDate": "2026-12-09T00:00:00.000Z",
-    "source": "Nature",
-    "sourceUrl": "https://www.nature.com/articles/d41586-026-03786-6",
     "category": "science",
     "positivityScore": 4
   },
@@ -595,58 +586,25 @@
     "positivityScore": 4
   },
   {
-    "title": "How to Deal with a Toxic Boss When You Can’t Quit Yet",
-    "link": "https://addicted2success.com/career/how-to-deal-with-a-toxic-boss/",
-    "description": "This toxic boss playbook gives you a triage table, a same-day incident log, the HR and EEOC timing rules and the 90-day exit plan I used to fire my own boss.\nThe post How to Deal with a Toxic Boss When You Can’t Quit Yet appeared first on Addicted 2 Success.",
-    "pubDate": "2026-12-10T00:14:46Z",
-    "source": "Addicted2success.com",
-    "sourceUrl": "https://addicted2success.com/career/how-to-deal-with-a-toxic-boss/",
-    "category": "health",
-    "author": "Joel Brown (Founder of Addicted2Success.com",
+    "title": "The Energy Transition’s Jobs Conundrum",
+    "link": "https://www.project-syndicate.org/commentary/just-energy-transition-requires-community-led-skills-development-by-baba-gqubule-1-2026-12",
+    "description": "As South Africa transitions away from coal-fired electricity generation, it has become clear that simply pursuing green initiatives will not transform livelihoods in affected communities. Ensuring a just transition will require a much broader economic diversi…",
+    "pubDate": "2026-12-10T15:43:41Z",
+    "source": "Project Syndicate",
+    "sourceUrl": "https://www.project-syndicate.org/commentary/just-energy-transition-requires-community-led-skills-development-by-baba-gqubule-1-2026-12",
+    "category": "climate",
+    "author": "Baba Gqubule",
     "positivityScore": 4
   },
   {
-    "title": "DIPA Brings Policymakers and Industry Leaders Together to...",
-    "link": "https://the9thestate.com/business/dipa-brings-policymakers-and-industry-leaders-together-to-advance-sustainable-digital-infrastructure",
-    "description": "DIPA Brings Policymakers and Industry Leaders Together to Advance Sustainable Digital Infrastructure",
-    "pubDate": "2026-12-09T21:21:21Z",
-    "source": "The9thestate.com",
-    "sourceUrl": "https://the9thestate.com/business/dipa-brings-policymakers-and-industry-leaders-together-to-advance-sustainable-digital-infrastructure",
+    "title": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury",
+    "link": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
+    "description": "One mission, two independent spacecraft. After eight years travelling through the inner Solar System and a months-long sequence of arrival manoeuvres, the ESA/JAXA BepiColombo mission now has two orbiters at Mercury. The European Space Agency’s Mercury Planet…",
+    "pubDate": "2026-12-10T09:40:00Z",
+    "source": "Esa.int",
+    "sourceUrl": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
     "category": "climate",
-    "author": "Swapna Mallik",
-    "positivityScore": 4
-  },
-  {
-    "title": "DIPA Unites Policymakers and Industry Leaders at Green & ...",
-    "link": "https://gupteswar.com/business/dipa-unites-policymakers-and-industry-leaders-at-green-sustainable-digital-connectivity-infrastructure-summit-2026-to-accelerate-energy-resilience",
-    "description": "DIPA Unites Policymakers and Industry Leaders at Green & Sustainable Digital Connectivity Infrastructure Summit 2026 to Accelerate Energy Resilience",
-    "pubDate": "2026-12-09T21:20:57Z",
-    "source": "Gupteswar.com",
-    "sourceUrl": "https://gupteswar.com/business/dipa-unites-policymakers-and-industry-leaders-at-green-sustainable-digital-connectivity-infrastructure-summit-2026-to-accelerate-energy-resilience",
-    "category": "climate",
-    "author": "Swapna Mallik",
-    "positivityScore": 4
-  },
-  {
-    "title": "Discoms gear up for winter as Delhi’s peak power demand likely to hit 6,300MW",
-    "link": "https://www.thehindubusinessline.com/economy/discoms-gear-up-for-winter-as-delhis-peak-power-demand-likely-to-hit-6300mw/article71796059.ece",
-    "description": "After hitting a record 8,748 megawatts (MW) in summer, Delhi’s peak power demand is expected to hit around 6,300 MW in winter, with the government and discoms making adequate arrangements to meet the rising consumption",
-    "pubDate": "2026-12-09T15:47:29Z",
-    "source": "BusinessLine",
-    "sourceUrl": "https://www.thehindubusinessline.com/economy/discoms-gear-up-for-winter-as-delhis-peak-power-demand-likely-to-hit-6300mw/article71796059.ece",
-    "category": "climate",
-    "author": "Rishi Ranjan Kala",
-    "positivityScore": 4
-  },
-  {
-    "title": "Higher output set to put pressure on aluminium prices in 2027",
-    "link": "https://www.thehindubusinessline.com/markets/commodities/higher-output-set-to-put-pressure-on-aluminium-prices-in-2027/article71795933.ece",
-    "description": "Aluminium prices likely under pressure in 2027 due to rising supply from West Asia and Indonesia, with only limited near-term recovery.",
-    "pubDate": "2026-12-09T14:42:26Z",
-    "source": "BusinessLine",
-    "sourceUrl": "https://www.thehindubusinessline.com/markets/commodities/higher-output-set-to-put-pressure-on-aluminium-prices-in-2027/article71795933.ece",
-    "category": "climate",
-    "author": "Subramani Ra Mancombu",
+    "author": null,
     "positivityScore": 4
   },
   {
@@ -672,61 +630,6 @@
     "positivityScore": 4
   },
   {
-    "title": "Adani Green doubles down on battery storage at Khavda, takes capacity to 10.14 GWh: What it means for India",
-    "link": "https://www.livemint.com/companies/news/adani-green-doubles-down-on-battery-storage-at-khavda-takes-capacity-to-10-14-gwh-what-it-means-for-india-11796744073458.html",
-    "description": "Adani Green said its Khavda's battery system can store 1 crore units of electricity, equivalent to the battery capacity of 2.5 lakh mid-sized electric cars.",
-    "pubDate": "2026-12-08T17:22:41Z",
-    "source": "Livemint",
-    "sourceUrl": "https://www.livemint.com/companies/news/adani-green-doubles-down-on-battery-storage-at-khavda-takes-capacity-to-10-14-gwh-what-it-means-for-india-11796744073458.html",
-    "category": "climate",
-    "author": "Ravi Hari",
-    "positivityScore": 4
-  },
-  {
-    "title": "US reaches 300GW of solar capacity",
-    "link": "https://biztoc.com/x/50ba15b83794ed74",
-    "description": "The rate of US solar power installations fell in the third quarter, but the industry still managed to pass an important milestone — 300 gigawatts of total capacity. Solar and batteries now account for three-quarters of all new US power generation capacity, an…",
-    "pubDate": "2026-12-08T15:19:44Z",
-    "source": "Biztoc.com",
-    "sourceUrl": "https://biztoc.com/x/50ba15b83794ed74",
-    "category": "climate",
-    "author": null,
-    "positivityScore": 4
-  },
-  {
-    "title": "Residential rooftop solar capacity crosses 20 GW led by AP, UP, Maharashtra",
-    "link": "https://www.thehindubusinessline.com/economy/residential-rooftop-solar-capacity-crosses-20-gw-led-by-ap-up-maharashtra/article71790814.ece",
-    "description": "Residential rooftop solar hits 20+ GW milestone under MBY; banks urged to accelerate loans in tier-1/2 villages ahead of March 2027 deadline.",
-    "pubDate": "2026-12-08T14:55:01Z",
-    "source": "BusinessLine",
-    "sourceUrl": "https://www.thehindubusinessline.com/economy/residential-rooftop-solar-capacity-crosses-20-gw-led-by-ap-up-maharashtra/article71790814.ece",
-    "category": "climate",
-    "author": "Rishi Ranjan Kala",
-    "positivityScore": 4
-  },
-  {
-    "title": "Lynas Rare Earths Shares Jump 7% as Miners Rally to Highest Level Since November on Critical Minerals Bets",
-    "link": "https://www.ibtimes.com.au/lynas-shares-rise-mining-stocks-rally-1880204",
-    "description": "Lynas Rare Earths shares rose nearly 7% as mining stocks rallied, extending the company's recovery despite no new price-sensitive announcement and ongoing operational challenges.",
-    "pubDate": "2026-12-10T05:10:59Z",
-    "source": "Ibtimes.com.au",
-    "sourceUrl": "https://www.ibtimes.com.au/lynas-shares-rise-mining-stocks-rally-1880204",
-    "category": "climate",
-    "author": "Tony Jackson",
-    "positivityScore": 4
-  },
-  {
-    "title": "American Gas Shipments Hit Record As Europe Burns Through Reserves",
-    "link": "https://dailycaller.com/2026/12/09/us-lng-exports-record-europe-gas-storage-energy-department/",
-    "description": "American gas exporters had their best month ever in November as Europe burned through its winter supply.",
-    "pubDate": "2026-12-09T21:54:46Z",
-    "source": "The Daily Caller",
-    "sourceUrl": "https://dailycaller.com/2026/12/09/us-lng-exports-record-europe-gas-storage-energy-department/",
-    "category": "climate",
-    "author": "Simon August",
-    "positivityScore": 4
-  },
-  {
     "title": "Three-flippered sea turtle named Endor healing in California",
     "link": "https://www.popsci.com/environment/endor-turtle-flipper-amuptation-california/",
     "description": "Veterinarians needed to amputate the marine reptile’s left flipper.\nThe post Three-flippered sea turtle named Endor healing in California appeared first on Popular Science.",
@@ -738,22 +641,12 @@
     "positivityScore": 4
   },
   {
-    "title": "Dow dumped record amount of likely cancer-causing toxin into air and Mississippi River",
-    "link": "https://www.theguardian.com/environment/2026/dec/07/dow-chemical-cancer-causing-toxins-mississippi-river-louisiana",
-    "description": "Investigation finds that tons of a chemical used in making plastics were released upstream from where about a million Louisianans get their drinking water\nA Dow Chemical plant outside New Orleans unlawfully released more than 40 tons of a toxic chemical called 1,4-dioxane into the air and the Mississippi River in 2024 in violation of the Clean Air Act, an investigation by the Floodlight newsroom has found.\nDow reported the release to authorities more than two years ago, but no effort was made by regulators to assess the fallout and the incident has escaped public notice until now.\n Continue reading...",
-    "pubDate": "Mon, 07 Dec 2026 12:00:24 GMT",
+    "title": "States brace to pay bigger share of food aid as millions kicked off Snap program",
+    "link": "https://www.theguardian.com/environment/2026/dec/11/states-lose-snap-food-stamp-assistance",
+    "description": "New restrictions and stricter work mandates, along with states paying more, have thrown program into disarray\nFor the first time in at least a decade, and maybe ever, Arizona food banks this year will feed more of the state’s residents than the national food stamp program, the Supplemental Nutrition Assistance Program (Snap).\nThat’s according to the Arizona Food Bank Network, whose member organizations are picking up the slack left by federal cuts to the program on which millions of Americans depend.\n Continue reading...",
+    "pubDate": "Fri, 11 Dec 2026 17:00:59 GMT",
     "source": "The Guardian Environment",
-    "sourceUrl": "https://www.theguardian.com/environment/2026/dec/07/dow-chemical-cancer-causing-toxins-mississippi-river-louisiana",
-    "category": "climate",
-    "positivityScore": 2
-  },
-  {
-    "title": "Figs and night-time gardening in vogue as climate heats up, says RHS",
-    "link": "https://www.theguardian.com/environment/2026/dec/11/figs-night-time-gardening-climate-heats-royal-horticultural-society",
-    "description": "Annual report by Royal Horticultural Society predicts trend to continue as temperatures rise\nTraditional English orchards generally contain apples and pears, but now fig trees are all the rage as the climate heats up, making it easier to grow the jammy fruit.\nGardening for night-time, with flowers whose sweet scent carries better in the evening, is also predicted to become a major trend for 2027, the Royal Horticultural Society (RHS) has said in its annual report. This is because hot summer evenings caused many to spill into their gardens into the late hours.\n Continue reading...",
-    "pubDate": "Fri, 11 Dec 2026 05:01:47 GMT",
-    "source": "The Guardian Environment",
-    "sourceUrl": "https://www.theguardian.com/environment/2026/dec/11/figs-night-time-gardening-climate-heats-royal-horticultural-society",
+    "sourceUrl": "https://www.theguardian.com/environment/2026/dec/11/states-lose-snap-food-stamp-assistance",
     "category": "climate",
     "positivityScore": 2
   },
@@ -848,16 +741,6 @@
     "positivityScore": 2
   },
   {
-    "title": "Diabetes study reveals the hidden cost of keeping blood sugar too steady",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261203012936.htm",
-    "description": "People with diabetes may enjoy a better quality of life when they allow for some natural blood sugar fluctuations while maintaining healthy glucose levels. Researchers suggest that the pressure to achieve perfectly stable blood sugar could create unnecessary stress and limit everyday enjoyment.",
-    "pubDate": "Mon, 07 Dec 2026 03:48:28 EST",
-    "source": "Science Daily Health",
-    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261203012936.htm",
-    "category": "health",
-    "positivityScore": 2
-  },
-  {
     "title": "Scientists uncover a hidden link between breathing, brainwaves, and memory",
     "link": "https://www.sciencedaily.com/releases/2026/11/261130075029.htm",
     "description": "Scientists have discovered that the brain closely tracks the unique shape of every breath, with subtle changes in breathing reflected in brainwaves associated with memory, emotion, and thinking. The findings reveal a previously underappreciated connection between breathing and the mind that could have important medical implications.",
@@ -898,23 +781,23 @@
     "positivityScore": 2
   },
   {
-    "title": "AI reveals why deadly brain cancer may be so difficult to stop",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261129014723.htm",
-    "description": "A new AI-powered technology reveals how aggressive brain cancer cells change their shape and movement as they invade healthy tissue and respond to treatment. The findings could help scientists develop more effective ways to stop glioblastoma from spreading and returning.",
-    "pubDate": "Wed, 02 Dec 2026 07:25:20 EST",
-    "source": "Science Daily Mind",
-    "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261129014723.htm",
-    "category": "health",
+    "title": "Three maths problems AI is yet to crack: ‘twin primes’, polynomials and well-behaved shapes",
+    "link": "https://www.nature.com/articles/d41586-026-03914-2",
+    "description": "",
+    "pubDate": "2026-12-11T00:00:00.000Z",
+    "source": "Nature",
+    "sourceUrl": "https://www.nature.com/articles/d41586-026-03914-2",
+    "category": "science",
     "positivityScore": 2
   },
   {
-    "title": "LSD and psilocybin leave surprisingly different marks on the brain",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261129014716.htm",
-    "description": "Psychedelic drugs may have far more distinct effects on the brain than scientists previously realized. Researchers from the University of Southern Denmark compared LSD, psilocybin, and 2C-B using brain scans in rats, discovering that each drug produced a unique pattern of brain activity, with differences still detectable a week later.",
-    "pubDate": "Sun, 29 Nov 2026 04:13:43 EST",
-    "source": "Science Daily Mind",
-    "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261129014716.htm",
-    "category": "health",
+    "title": "‘Almost all important scientific discoveries will involve AI’: Anthropic co-founder on what’s coming",
+    "link": "https://www.nature.com/articles/d41586-026-04061-4",
+    "description": "",
+    "pubDate": "2026-12-11T00:00:00.000Z",
+    "source": "Nature",
+    "sourceUrl": "https://www.nature.com/articles/d41586-026-04061-4",
+    "category": "science",
     "positivityScore": 2
   },
   {
@@ -938,12 +821,12 @@
     "positivityScore": 2
   },
   {
-    "title": "Breakthrough ‘metalens’ tech could transform medicine — and your phone",
-    "link": "https://www.nature.com/articles/d41586-026-03962-8",
-    "description": "",
-    "pubDate": "2026-12-09T00:00:00.000Z",
-    "source": "Nature",
-    "sourceUrl": "https://www.nature.com/articles/d41586-026-03962-8",
+    "title": "Rare bats get £260k home renovation to protect species",
+    "link": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss",
+    "description": "A stone building and an old cottage are being renovated to make them better homes for rare bats.",
+    "pubDate": "Fri, 11 Dec 2026 23:01:13 GMT",
+    "source": "BBC Science",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss",
     "category": "science",
     "positivityScore": 2
   },
@@ -988,6 +871,16 @@
     "positivityScore": 2
   },
   {
+    "title": "Earth may owe its existence to giant magnetic storms on dying stars",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm",
+    "description": "Powerful magnetic storms and a gigantic eruption on the red giant Mira have revealed a previously overlooked mechanism for spreading the building blocks of stars, planets, and life throughout the galaxy. The discovery challenges decades of astronomical thinking and could rewrite part of the story of our own cosmic origins.",
+    "pubDate": "Fri, 11 Dec 2026 06:19:31 EST",
+    "source": "Science Daily Top",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm",
+    "category": "science",
+    "positivityScore": 2
+  },
+  {
     "title": "Scientists discover how to destroy nearly indestructible “forever chemicals”",
     "link": "https://www.sciencedaily.com/releases/2026/12/261207182504.htm",
     "description": "Scientists have developed an innovative technology that uses hydrogen and palladium nanoparticles to break apart notoriously persistent forever chemicals. The system removed more than 90% of six tested PFAS compounds while chemically dismantling much of their extraordinarily durable structure.",
@@ -1008,14 +901,124 @@
     "positivityScore": 2
   },
   {
-    "title": "Jaslok Hospital claims improvement in Parkinson’s patients with gait freeze through change in brain implant setting",
-    "link": "https://www.thehindubusinessline.com/companies/jaslok-hospital-claims-improvement-in-parkinsons-patients-with-gait-freeze-through-change-in-brain-implant-setting/article71792303.ece",
-    "description": "Adjusting one setting on an existing brain implant helped four Parkinson’s patients regain gait, says Paresh K. Doshi of Jaslok Hospital",
-    "pubDate": "2026-12-08T16:01:42Z",
-    "source": "BusinessLine",
-    "sourceUrl": "https://www.thehindubusinessline.com/companies/jaslok-hospital-claims-improvement-in-parkinsons-patients-with-gait-freeze-through-change-in-brain-implant-setting/article71792303.ece",
+    "title": "ChatGPT and Claude Show Startling Signs They’ve Picked Up the Language of Biology",
+    "link": "https://singularityhub.com/2026/12/10/chatgpt-and-claude-show-startling-signs-theyve-picked-up-the-language-of-biology/",
+    "description": "General-purpose AI models are learning to predict and design proteins, rivaling specialized biology tools.\nThe post ChatGPT and Claude Show Startling Signs They’ve Picked Up the Language of Biology appeared first on SingularityHub.",
+    "pubDate": "2026-12-10T15:00:00Z",
+    "source": "Singularity Hub",
+    "sourceUrl": "https://singularityhub.com/2026/12/10/chatgpt-and-claude-show-startling-signs-theyve-picked-up-the-language-of-biology/",
     "category": "science",
-    "author": "BL Mumbai Bureau",
+    "author": "Shelly Fan",
+    "positivityScore": 2
+  },
+  {
+    "title": "Teachers key to fostering early interest in science: BRIN head",
+    "link": "https://en.antaranews.com/news/449099/teachers-key-to-fostering-early-interest-in-science-brin-head",
+    "description": "Indonesia’s National Research and Innovation Agency (BRIN) Head Arif Satria emphasized that the key to fostering young people's early interest in ...",
+    "pubDate": "2026-12-10T08:05:21Z",
+    "source": "Antaranews.com",
+    "sourceUrl": "https://en.antaranews.com/news/449099/teachers-key-to-fostering-early-interest-in-science-brin-head",
+    "category": "science",
+    "author": "Sean F, Fauzul Azhim Bin Fakhrurazi",
+    "positivityScore": 2
+  },
+  {
+    "title": "Has Maryland already solved America’s healthcare cost problem?",
+    "link": "https://www.vox.com/good-medicine-newsletter/513910/universal-healthcare-hospital-budgets-medicare-for-all",
+    "description": "Everybody knows the big problem in American healthcare: It’s too expensive. And yet bringing costs under control is not as simple as it may sound.  If you cap payments to hospitals or physicians, that could mean hospitals lay off nurses or doctors close their…",
+    "pubDate": "2026-12-10T20:23:18Z",
+    "source": "Vox",
+    "sourceUrl": "https://www.vox.com/good-medicine-newsletter/513910/universal-healthcare-hospital-budgets-medicare-for-all",
+    "category": "health",
+    "author": "Dylan Scott",
+    "positivityScore": 2
+  },
+  {
+    "title": "What is post-quantum cryptography and why are the NSA, Google, OpenAI, and all the big technology companies are asking for it now",
+    "link": "https://timesofindia.indiatimes.com/technology/tech-news/what-is-post-quantum-cryptography-and-why-are-the-nsa-google-openai-and-all-the-big-technology-companies-are-asking-for-it-now/articleshow/136613320.cms",
+    "description": "The NSA and companies including Google, Apple and OpenAI want organisations to move to post-quantum cryptography now, after AI models from OpenAI and Anthropic found weaknesses in some of the maths that protects internet traffic. Here's what post-quantum cryp…",
+    "pubDate": "2026-12-10T09:04:26Z",
+    "source": "The Times of India",
+    "sourceUrl": "https://timesofindia.indiatimes.com/technology/tech-news/what-is-post-quantum-cryptography-and-why-are-the-nsa-google-openai-and-all-the-big-technology-companies-are-asking-for-it-now/articleshow/136613320.cms",
+    "category": "health",
+    "author": "TOI Tech Desk",
+    "positivityScore": 2
+  },
+  {
+    "title": "U.S. and South Korea revive stalled nuclear submarine talks after six-month freeze",
+    "link": "https://www.naturalnews.com/2026-12-11-south-korea-nuclear-submarine-freeze.html",
+    "description": "Trump approved a nuclear submarine deal with South Korea in late 2025 but only one round of talks has occurred since Seoul committed to $350 billion U.S. investment, which remains unresolved as negotiations resume U.S. raised concerns over South Korea’s treat…",
+    "pubDate": "2026-12-11T06:00:00Z",
+    "source": "Naturalnews.com",
+    "sourceUrl": "https://www.naturalnews.com/2026-12-11-south-korea-nuclear-submarine-freeze.html",
+    "category": "health",
+    "author": "Cassie B.",
+    "positivityScore": 2
+  },
+  {
+    "title": "Chapter 7 vs. Chapter 13 Bankruptcy: How to Choose the Right Debt Relief Option",
+    "link": "https://radaronline.com/p/chapter-7-vs-chapter-13-bankruptcy-how-to-choose-the-right-debt-relief-option/",
+    "description": "Compare Chapter 7 and Chapter 13 bankruptcy by eligibility, property protection, repayment, and cost. Learn which questions matter before choosing a chapter.",
+    "pubDate": "2026-12-11T05:00:00Z",
+    "source": "Radaronline.com",
+    "sourceUrl": "https://radaronline.com/p/chapter-7-vs-chapter-13-bankruptcy-how-to-choose-the-right-debt-relief-option/",
+    "category": "health",
+    "author": "Radar Staff",
+    "positivityScore": 2
+  },
+  {
+    "title": "NIH and Novo Nordisk Launch Trial Testing Semaglutide, the Drug in Ozempic and Wegovy, for Long COVID",
+    "link": "https://www.medicaldaily.com/nih-novo-nordisk-semaglutide-long-covid-trial-482286",
+    "description": "A new NIH and Novo Nordisk trial is testing semaglutide for long COVID, but the drug has not yet been shown to improve symptoms and should not be used off-label.",
+    "pubDate": "2026-12-11T04:33:08Z",
+    "source": "Medical Daily",
+    "sourceUrl": "https://www.medicaldaily.com/nih-novo-nordisk-semaglutide-long-covid-trial-482286",
+    "category": "health",
+    "author": "Cole Mercer",
+    "positivityScore": 2
+  },
+  {
+    "title": "Why is my neon tetra poop stringy?",
+    "link": "https://www.lifesciencesworld.com/why-is-my-neon-tetra-poop-stringy/",
+    "description": "Why is My Neon Tetra Poop Stringy? Understanding the Causes and Solutions Stringy, white neon tetra poop often indicates an internal parasitic infection or digestive issue. Addressing the underlying cause is crucial for the health and survival of your delicat…",
+    "pubDate": "2026-12-11T05:02:29Z",
+    "source": "Lifesciencesworld.com",
+    "sourceUrl": "https://www.lifesciencesworld.com/why-is-my-neon-tetra-poop-stringy/",
+    "category": "health",
+    "author": "Ava Reynolds",
+    "positivityScore": 2
+  },
+  {
+    "title": "I Can’t Hit My Way Out of This",
+    "link": "https://www.theplayerstribune.com/tiare-jennings-softball-athletes-unlimited-texas-volts",
+    "description": "Tiare Jennings has a chronic kidney disease called FSGS. She’s not ready to give up: “I wish I could tell you that I’ll get the transplant, recover, get back on the field, and put on that Team USA jersey at the Olympics.”",
+    "pubDate": "2026-12-10T14:49:07Z",
+    "source": "The Players' Tribune",
+    "sourceUrl": "https://www.theplayerstribune.com/tiare-jennings-softball-athletes-unlimited-texas-volts",
+    "category": "health",
+    "author": "Tiare Jennings",
+    "positivityScore": 2
+  },
+  {
+    "title": "Enough is Enough with RGGI",
+    "link": "https://wattsupwiththat.com/2026/12/10/enough-is-enough-with-rggi/",
+    "description": "The petition does not ask the court to decide whether RGGI is good policy. It asks the court to make the agencies follow the law and do an honest environmental review before locking in the next decade.\nThe post Enough is Enough with RGGI appeared first on Wat…",
+    "pubDate": "2026-12-11T02:03:00Z",
+    "source": "Wattsupwiththat.com",
+    "sourceUrl": "https://wattsupwiththat.com/2026/12/10/enough-is-enough-with-rggi/",
+    "category": "climate",
+    "author": "Guest Blogger",
+    "positivityScore": 2
+  },
+  {
+    "title": "New Zealand needs more data centres to grow our economy. We’ll be paying for them regardless – Simon Bridges",
+    "link": "https://www.nzherald.co.nz/nz/new-zealand-needs-more-data-centres-to-grow-our-economy-well-be-paying-for-them-regardless-simon-bridges/premium/WHMV5GE6YFGH7FL4QMCJSAHYYE/",
+    "description": "OPINION: New Zealand is a favoured nation to piggyback off the world's AI superpower.",
+    "pubDate": "2026-12-10T16:00:00Z",
+    "source": "New Zealand Herald",
+    "sourceUrl": "https://www.nzherald.co.nz/nz/new-zealand-needs-more-data-centres-to-grow-our-economy-well-be-paying-for-them-regardless-simon-bridges/premium/WHMV5GE6YFGH7FL4QMCJSAHYYE/",
+    "category": "climate",
+    "author": "Simon Bridges",
     "positivityScore": 2
   }
 ]
