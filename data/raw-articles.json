@@ -40,6 +40,16 @@
     "positivityScore": 11
   },
   {
+    "title": "A CSIRO report is being used to claim renewable energy will increase power bills. What does it really say? | Temperature Check",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/09/csiro-gencost-report-renewable-energy-power-bills-explained",
+    "description": "Australia’s science agency once more finds electricity from solar and wind is the cheapest option – but the data is yet again being cherrypicked\n\nSign up for climate and environment editor Adam Morton’s free Clear Air newsletter here\n\nTwice a year – once in draft form and then again in its final iteration – the CSIRO releases a report about the costs of electricity generation.\nTwice a year, thanks to the deep politicisation of the energy and climate issue in Australia, this highly technical report gets cherrypicked to generate whatever headline serves a political point the best.\nSign up to get climate and environment editor Adam Morton’s Clear Air column as a free newsletter\n Continue reading...",
+    "pubDate": "Tue, 08 Dec 2026 23:00:51 GMT",
+    "source": "The Guardian Environment",
+    "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/09/csiro-gencost-report-renewable-energy-power-bills-explained",
+    "category": "climate",
+    "positivityScore": 10
+  },
+  {
     "title": "Scientists finally crack the secret code of a 400-year-old shipwreck lock",
     "link": "https://www.sciencedaily.com/releases/2026/12/261201005910.htm",
     "description": "Scientists have used advanced CT scanning technology to crack the secret four-letter code of a combination lock recovered from a shipwreck more than 400 years old. The discovery solves a centuries-old mystery while raising intriguing new questions about the treasure the lock once protected and the meaning behind its code.",
@@ -120,6 +130,16 @@
     "positivityScore": 8
   },
   {
+    "title": "Scientists discover a way to rebuild aging bones and slow bone loss",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261209235639.htm",
+    "description": "A promising experimental compound helped rebuild and strengthen aging bones in elderly mice while simultaneously slowing bone loss and reversing some signs of cellular aging. The discovery could lead to a new generation of osteoporosis treatments that restore the body's natural ability to build bone.",
+    "pubDate": "Fri, 11 Dec 2026 21:06:26 EST",
+    "source": "Science Daily Health",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261209235639.htm",
+    "category": "health",
+    "positivityScore": 8
+  },
+  {
     "title": "A simple pill could dramatically improve recovery after a stroke",
     "link": "https://www.sciencedaily.com/releases/2026/12/261209060232.htm",
     "description": "A major clinical trial found that the oral drug edaravone significantly improved stroke recovery by helping protect the brain from oxidative damage. Nearly two-thirds of treated patients experienced little or no disability after 90 days, compared with fewer than half of those receiving a placebo.",
@@ -150,14 +170,25 @@
     "positivityScore": 8
   },
   {
-    "title": "Talvey Wins Two FDA Approvals for Relapsed Myeloma as Combination Regimens Cut Progression Risk by Up to 72%",
-    "link": "https://www.medicaldaily.com/talvey-fda-approval-relapsed-myeloma-monumental-3-482291",
-    "description": "The FDA approved Talvey combinations for relapsed multiple myeloma after one prior treatment and granted full approval for Talvey alone after four therapies, based on improved progression-free survival.",
-    "pubDate": "2026-12-11T04:45:11Z",
-    "source": "Medical Daily",
-    "sourceUrl": "https://www.medicaldaily.com/talvey-fda-approval-relapsed-myeloma-monumental-3-482291",
-    "category": "health",
-    "author": "Cole Mercer",
+    "title": "PM Modi cites UPI, smartphone growth as examples of India's 'we dream, we deliver' vision during Toronto address",
+    "link": "https://m.economictimes.com/news/india/pm-modi-cites-upi-smartphone-growth-as-examples-of-indias-we-dream-we-deliver-vision-during-toronto-address/articleshow/136670859.cms",
+    "description": "During his Toronto address, Modi outlined India's progress in energy, payments and phone manufacturing to diaspora members. Solar capacity reached 175 gigawatts, while non-fossil sources supplied half of India's installed electricity capacity, he said. He als…",
+    "pubDate": "2026-12-12T02:14:58Z",
+    "source": "Economictimes.com",
+    "sourceUrl": "https://m.economictimes.com/news/india/pm-modi-cites-upi-smartphone-growth-as-examples-of-indias-we-dream-we-deliver-vision-during-toronto-address/articleshow/136670859.cms",
+    "category": "climate",
+    "author": "ANI",
+    "positivityScore": 8
+  },
+  {
+    "title": "American conservationists formalised a recovery project in 2024 for one of North America’s rarest rattlesnakes; two years later, three zoo-born snakes have been released into their native New Mexico habitat",
+    "link": "https://timesofindia.indiatimes.com/science/wildlife/american-conservationists-formalised-a-recovery-project-in-2024-for-one-of-north-americas-rarest-rattlesnakes-two-years-later-three-zoo-born-snakes-have-been-released-into-their-native-new-mexico-habitat/articleshow/136646554.cms",
+    "description": "In September 2026, three New Mexico ridge-nosed rattlesnakes were released into their natural environment, showcasing a major success for Project Obscurus, a collaborative effort between the U.S. Fish and Wildlife Service and various zoological institutions. …",
+    "pubDate": "2026-12-12T04:32:04Z",
+    "source": "The Times of India",
+    "sourceUrl": "https://timesofindia.indiatimes.com/science/wildlife/american-conservationists-formalised-a-recovery-project-in-2024-for-one-of-north-americas-rarest-rattlesnakes-two-years-later-three-zoo-born-snakes-have-been-released-into-their-native-new-mexico-habitat/articleshow/136646554.cms",
+    "category": "wildlife",
+    "author": "TOI Science Desk",
     "positivityScore": 8
   },
   {
@@ -311,22 +342,22 @@
     "positivityScore": 7
   },
   {
+    "title": "Salmon lice ads, steak offsetting, saving abattoirs: can the new tactics of vegan pragmatists win over meat-eaters?",
+    "link": "https://www.theguardian.com/lifeandstyle/2026/dec/12/salmon-lice-steak-offsetting-saving-abattoirs-new-vegan-tactics",
+    "description": "The plant-based movement has stalled and now some proponents are asking if there’s a better way to change minds – one that might involve working with the very industry they want to abolish\nIn May, influencer Gaz Oakley announced that he was no longer vegan. Since launching his Instagram feed, avantgardevegan, a decade earlier, the toned, twinkly-eyed chef had become a posterboy for vegan living at its most seductive, amassing 1.7 million followers who guzzled his aspirational plant-based content. When Oakley moved to rural Wales during the pandemic, he embraced a closer relationship with the origins of his food. He shared his adventures in growing vegetables, foraging and self-sufficiency – so far, so plant-based. But speaking on a wellbeing podcast, he painted a picture of a life that, though wholesome, wasn’t vegan: he kept rescue chickens for eggs, used honey in his cooking and was interested in eating “invasive species” such as crayfish, venison and pigeon. “I stopped defining myself as vegan,” he later said, “because the black and white rules no longer aligned with [the] lifestyle I was building.”\nThe backlash from vegans ran from disappointed to a vicious sense of betrayal. Reddit comments questioned Oakley’s rationale, from the “vague, non-specific health issues that were magically cured overnight by adding ‘small amounts’ of eggs and fish” to his idea of eating “invasive species” – would this extend to feral cats or foxes? He was “a tiny photogenic moron” who had used the vegan label “to get views”. “Veganism isn’t a diet,” one commentator wrote, a view echoed by prominent activist Ed Winters (known online as Earthling Ed) in his Substack response to the furore. By rejecting the “vegan label”, Winters argued, Oakley had fundamentally misunderstood veganism itself: “[It] is not a label for us, it’s an ethical position for the animals.”\n Continue reading...",
+    "pubDate": "Sat, 12 Dec 2026 06:00:29 GMT",
+    "source": "The Guardian Environment",
+    "sourceUrl": "https://www.theguardian.com/lifeandstyle/2026/dec/12/salmon-lice-steak-offsetting-saving-abattoirs-new-vegan-tactics",
+    "category": "climate",
+    "positivityScore": 6
+  },
+  {
     "title": "Tiny grains of sand could reveal what Mars was like billions of years ago",
     "link": "https://www.sciencedaily.com/releases/2026/12/261202080918.htm",
     "description": "Stanford researchers have discovered that sand dunes act as natural wind speedometers, with grain size revealing how fast the winds that formed them were blowing. The finding could unlock billions of years of hidden climate history on Earth, Mars, and potentially other worlds across the solar system.",
     "pubDate": "Tue, 08 Dec 2026 07:49:00 EST",
     "source": "Science Daily Environment",
     "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261202080918.htm",
-    "category": "climate",
-    "positivityScore": 6
-  },
-  {
-    "title": "Galileo may have built a remarkable telescope that history forgot",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261129061051.htm",
-    "description": "A forgotten 1666 manuscript may reveal a previously unknown technological achievement by Galileo Galilei. A researcher discovered detailed descriptions and drawings of a four-lens telescope explicitly attributed to the famous scientist. If confirmed, the finding would push back the known history of four-lens telescopes by more than a decade. It could also provide unprecedented insight into Galileo’s experiments with optical technology.",
-    "pubDate": "Wed, 02 Dec 2026 20:50:52 EST",
-    "source": "Science Daily Environment",
-    "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261129061051.htm",
     "category": "climate",
     "positivityScore": 6
   },
@@ -338,6 +369,16 @@
     "source": "Science Daily Climate",
     "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261126033501.htm",
     "category": "climate",
+    "positivityScore": 6
+  },
+  {
+    "title": "Scientists discover a hidden immune switch that could shut down gut inflammation",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261209235655.htm",
+    "description": "Researchers have discovered an unexpected immune mechanism that can suppress chronic gut inflammation by blocking, rather than activating, a key cellular signal. The breakthrough could unlock new treatment strategies for inflammatory bowel disease, food allergies, and other chronic inflammatory conditions.",
+    "pubDate": "Sat, 12 Dec 2026 08:28:38 EST",
+    "source": "Science Daily Health",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261209235655.htm",
+    "category": "health",
     "positivityScore": 6
   },
   {
@@ -372,25 +413,25 @@
     "positivityScore": 6
   },
   {
-    "title": "GenusPlus Shares Climb Nearly 6% as Power Grid Contractor Extends Rebound From October Sell-Off on Energy Boom",
-    "link": "https://www.ibtimes.com.au/genusplus-shares-rise-infrastructure-stocks-recover-1880202",
-    "description": "GenusPlus shares gained nearly 6% without a new company announcement, extending their recovery as investors weighed strong earnings, infrastructure demand and expectations for continued growth.",
-    "pubDate": "2026-12-10T05:11:28Z",
-    "source": "Ibtimes.com.au",
-    "sourceUrl": "https://www.ibtimes.com.au/genusplus-shares-rise-infrastructure-stocks-recover-1880202",
-    "category": "climate",
-    "author": "Mike Claire",
+    "title": "Meet Nkhooa Molahlehi, who began seeking land to build a snake conservation park in 2006; 20 years later, he has finally secured a 2.4-hectare site after facing rejection and accusations of witchcraft",
+    "link": "https://timesofindia.indiatimes.com/world/rest-of-world/meet-nkhooa-molahlehi-who-began-seeking-land-to-build-a-snake-conservation-park-in-2006-20-years-later-he-has-finally-secured-a-2-4-hectare-site-after-facing-rejection-and-accusations-of-witchcraft/articleshow/136650036.cms",
+    "description": "Nkhooa Molahlehi spent nearly three decades pursuing his dream to build Lesotho's first snake conservation park. Despite facing community rejection, accusations of witchcraft, family estrangement, and a twenty-year administrative delay, he persevered. He fund…",
+    "pubDate": "2026-12-12T05:29:38Z",
+    "source": "The Times of India",
+    "sourceUrl": "https://timesofindia.indiatimes.com/world/rest-of-world/meet-nkhooa-molahlehi-who-began-seeking-land-to-build-a-snake-conservation-park-in-2006-20-years-later-he-has-finally-secured-a-2-4-hectare-site-after-facing-rejection-and-accusations-of-witchcraft/articleshow/136650036.cms",
+    "category": "wildlife",
+    "author": "TOI World Desk",
     "positivityScore": 6
   },
   {
-    "title": "Targeting venom metalloproteinases and phospholipase A2 improves muscle repair following Bitis arietans venom-induced myonecrosis",
-    "link": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014923",
-    "description": "Author summary Bitis arietans venom can cause severe skeletal muscle injury, persistent fibrosis, and long-term functional impairment. Although antivenom remains the primary treatment, its ability to prevent myonecrosis and its consequences is clinically limi…",
-    "pubDate": "2026-12-10T14:00:00Z",
-    "source": "Plos.org",
-    "sourceUrl": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014923",
+    "title": "A baby koala named Sprinkles was found clinging to her dead mother in a mud-filled hole at an Australian construction site; after treatment for pneumonia, she is now recovering with an experienced wildlife carer",
+    "link": "https://timesofindia.indiatimes.com/science/wildlife/a-baby-koala-named-sprinkles-was-found-clinging-to-her-dead-mother-in-a-mud-filled-hole-at-an-australian-construction-site-after-treatment-for-pneumonia-she-is-now-recovering-with-an-experienced-wildlife-carer/articleshow/136644817.cms",
+    "description": "In a heart-wrenching incident in Australia, Sprinkles, a young koala, was discovered clinging to her deceased mother after a tragic accident. The rescue team noted that she had held on for more than 24 hours. Upon her arrival at the Australia Zoo Wildlife Hos…",
+    "pubDate": "2026-12-12T02:27:11Z",
+    "source": "The Times of India",
+    "sourceUrl": "https://timesofindia.indiatimes.com/science/wildlife/a-baby-koala-named-sprinkles-was-found-clinging-to-her-dead-mother-in-a-mud-filled-hole-at-an-australian-construction-site-after-treatment-for-pneumonia-she-is-now-recovering-with-an-experienced-wildlife-carer/articleshow/136644817.cms",
     "category": "wildlife",
-    "author": "Sodiq Adeyemi, Mustafa Al-Asady, Robert Mitchell, Jarred Williams, José R. Almeida, Ketan Patel",
+    "author": "TOI Science Desk",
     "positivityScore": 6
   },
   {
@@ -405,22 +446,12 @@
     "positivityScore": 6
   },
   {
-    "title": "This nut could survive anything. Why are its crops coming up empty in California?",
-    "link": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/09/pistachio-trees-struggling-california",
-    "description": "For decades, pistachios seemed particularly well suited to the US state. Now growers are confronting an agricultural puzzle with no easy answers\n“Blank, blank, blank, blank, blank.”\nRichard Matoian has grabbed a pair of hand clippers and is slicing open pistachios, one after another, in his orchard on the west side of Fresno, California. The crop is still ripening but each nut on the first tree reveals the same dismal surprise: nothing’s inside. No fruit, no meat, just an empty shell.\n Continue reading...",
-    "pubDate": "Thu, 10 Dec 2026 15:00:31 GMT",
+    "title": "Saudi Arabia 2034 will be the Climate World Cup, and the heat is already rising | Barney Ronay",
+    "link": "https://www.theguardian.com/football/2026/dec/12/saudi-arabia-2034-world-cup-climate-crisis",
+    "description": "The first of 14 new venues has been completed this week – and it is a telling irony that it is called the Aramco Stadium\nHave you noticed the way language becomes more clinical and obscure when things are, for want of a better phrase, turning to crap? Suddenly you’re being called “sir”. My advice is try not to be called “sir” ever, particularly in the US, where this basically means you’re about to be Tasered in the head while someone films you and puts it on YouTube.\nYou might be in a hospital bed and suddenly a strangely formal language is being used. The doctor is explaining in a soft voice that you’re getting tired now, and you think, yeah, fine, I can just have a nap and watch Super Sunday, until slowly you start to realise he’s just told you you’re going to die, that the figure at the back of the room isn’t here to give you a blancmange, he’s holding a scythe and doing the “cut” gesture with his horrible bony hand. You know those times? Great times.\n Continue reading...",
+    "pubDate": "Sat, 12 Dec 2026 06:00:33 GMT",
     "source": "The Guardian Environment",
-    "sourceUrl": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/09/pistachio-trees-struggling-california",
-    "category": "climate",
-    "positivityScore": 4
-  },
-  {
-    "title": "Bird that has fathered up to 70 chicks becomes oldest tit on record in UK",
-    "link": "https://www.theguardian.com/environment/2026/dec/11/marsh-tit-bird-becomes-oldest-tit-on-record-uk",
-    "description": "Marsh tit, last seen at Monks Wood national nature reserve last week, is nearly 12 years old and has had 10 mates\nA marsh tit that has had 10 mates and may have fathered up to 70 chicks has become the oldest bird of any tit species recorded in Britain.\nThe male, aged 11 years and seven months, was last seen on 1 December in the Monks Wood national nature reserve in Cambridgeshire, where researchers first ringed him as a juvenile in 2015.\n Continue reading...",
-    "pubDate": "Fri, 11 Dec 2026 16:00:10 GMT",
-    "source": "The Guardian Environment",
-    "sourceUrl": "https://www.theguardian.com/environment/2026/dec/11/marsh-tit-bird-becomes-oldest-tit-on-record-uk",
+    "sourceUrl": "https://www.theguardian.com/football/2026/dec/12/saudi-arabia-2034-world-cup-climate-crisis",
     "category": "climate",
     "positivityScore": 4
   },
@@ -482,6 +513,16 @@
     "source": "Science Daily Climate",
     "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261116023403.htm",
     "category": "climate",
+    "positivityScore": 4
+  },
+  {
+    "title": "A vitamin B2 compound could unlock a hidden immune defense against cancer",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261209235649.htm",
+    "description": "Scientists have discovered that a compound derived from vitamin B2 can work with bacteria inside lung tumors to awaken a powerful but overlooked branch of the immune system. The discovery could pave the way for a new generation of cancer immunotherapies that are more accessible and less dependent on personalized treatments.",
+    "pubDate": "Sat, 12 Dec 2026 07:28:04 EST",
+    "source": "Science Daily Health",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261209235649.htm",
+    "category": "health",
     "positivityScore": 4
   },
   {
@@ -575,14 +616,47 @@
     "positivityScore": 4
   },
   {
-    "title": "The James Webb Space Telescope may have just discovered the 1st-known moons outside of our solar system - Space",
-    "link": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWmxuT2hHeExvZUhMS2VlcEt1eUJJQ1dKWDk1NFJCYjlXU2U5MjVfVXdzc3habGQ3c01xbjVQb3JmNTFoR2lGX1RuM1o4azhsQy0zdl9seXdGZWlIZzBmR2FadXVzbjhXZmZVMkNDLWpUeS1xdmhGUXFIcWo3blJ2Si1wZE1ZYjNCWGhtNGVnUEV4bnFuTE9IeGE0RmlSMktJRFhIbVlJa2h2aHQ5ZENVQjgxbWJPTm1qSlZua0xramx0b1RCY3lvdm4tZkdDTnR2eHEzcGFLYzBZWjlmdnBv?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jCjx9BfFYQIQK6fi_uVoHgGgqAFR19mDUUIezegbadnx9qPRgXjS1HOArzD8NrgmmMDM0PiDRLuGUP1grF-VpN7AqceVLPK",
-    "description": "<ol><li>The James Webb Space Telescope may have just discovered the 1st-known moons outside of our solar system  Space\r\n</li><li>In a star nursery close to Earth, astronomers detect signs of three newborn moons  Phys.org\r\n</li><li>Three weird candidates show …",
-    "pubDate": "2026-12-09T15:18:55Z",
-    "source": "Google News",
-    "sourceUrl": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWmxuT2hHeExvZUhMS2VlcEt1eUJJQ1dKWDk1NFJCYjlXU2U5MjVfVXdzc3habGQ3c01xbjVQb3JmNTFoR2lGX1RuM1o4azhsQy0zdl9seXdGZWlIZzBmR2FadXVzbjhXZmZVMkNDLWpUeS1xdmhGUXFIcWo3blJ2Si1wZE1ZYjNCWGhtNGVnUEV4bnFuTE9IeGE0RmlSMktJRFhIbVlJa2h2aHQ5ZENVQjgxbWJPTm1qSlZua0xramx0b1RCY3lvdm4tZkdDTnR2eHEzcGFLYzBZWjlmdnBv?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jCjx9BfFYQIQK6fi_uVoHgGgqAFR19mDUUIezegbadnx9qPRgXjS1HOArzD8NrgmmMDM0PiDRLuGUP1grF-VpN7AqceVLPK",
+    "title": "Canada’s viral vector revolution: How biotechnology is reshaping medicine in 2026",
+    "link": "https://www.digitaljournal.com/article/canadas-viral-vector-revolution-how-biotechnology-is-reshaping-medicine-in-2026/",
+    "description": "From gene therapies and engineered immune cells to advanced biomanufacturing, Canada is strengthening its position in a rapidly evolving biotechnology industry. Yet scientific innovation is only part of the challenge. The next test is whether these technologi…",
+    "pubDate": "2026-12-11T23:05:45Z",
+    "source": "Digital Journal",
+    "sourceUrl": "https://www.digitaljournal.com/article/canadas-viral-vector-revolution-how-biotechnology-is-reshaping-medicine-in-2026/",
     "category": "science",
-    "author": null,
+    "author": "Dr Tim Sandle",
+    "positivityScore": 4
+  },
+  {
+    "title": "Meet Aadya Agarwal, the 15-year-old Indian-American student recognised by MIT Solve for her AI-powered water quality project, now a global finalist in the 2026 Breakthrough Junior Challenge for her exosome-based drug delivery explainer",
+    "link": "https://timesofindia.indiatimes.com/education/news/meet-aadya-agarwal-the-15-year-old-indian-american-student-recognised-by-mit-solve-for-her-ai-powered-water-quality-project-now-a-global-finalist-in-the-2026-breakthrough-junior-challenge-for-her-exosome-based-drug-delivery-explainer/articleshow/136644100.cms",
+    "description": "At just 15, Aadya Agarwal has earned a place among 15 global finalists in the 2026 Breakthrough Junior Challenge for her science explainer on how exosomes could potentially deliver medicines across the blood-brain barrier. A student at The Lawrenceville Schoo…",
+    "pubDate": "2026-12-11T07:59:40Z",
+    "source": "The Times of India",
+    "sourceUrl": "https://timesofindia.indiatimes.com/education/news/meet-aadya-agarwal-the-15-year-old-indian-american-student-recognised-by-mit-solve-for-her-ai-powered-water-quality-project-now-a-global-finalist-in-the-2026-breakthrough-junior-challenge-for-her-exosome-based-drug-delivery-explainer/articleshow/136644100.cms",
+    "category": "science",
+    "author": "Sanjay Sharma",
+    "positivityScore": 4
+  },
+  {
+    "title": "Florida's deadly citrus disease found at Calif. farm for first time",
+    "link": "https://www.sfgate.com/bayarea/article/oc-citrus-disease-22576434.php",
+    "description": "There is no known cure.",
+    "pubDate": "2026-12-11T19:52:55Z",
+    "source": "SFGate",
+    "sourceUrl": "https://www.sfgate.com/bayarea/article/oc-citrus-disease-22576434.php",
+    "category": "health",
+    "author": "Farley Elliott",
+    "positivityScore": 4
+  },
+  {
+    "title": "The Case for Pumped Storage Does Not Stack Up",
+    "link": "https://wattsupwiththat.com/2026/12/11/the-case-for-pumped-storage-does-not-stack-up/",
+    "description": "Yet in their wisdom, DESNZ have decided to spend £6 billion in order to save £12.6 million a year!\nThe post The Case for Pumped Storage Does Not Stack Up appeared first on Watts Up With That?.",
+    "pubDate": "2026-12-11T10:03:00Z",
+    "source": "Wattsupwiththat.com",
+    "sourceUrl": "https://wattsupwiththat.com/2026/12/11/the-case-for-pumped-storage-does-not-stack-up/",
+    "category": "climate",
+    "author": "Guest Blogger",
     "positivityScore": 4
   },
   {
@@ -597,6 +671,17 @@
     "positivityScore": 4
   },
   {
+    "title": "CN takes delivery of its first-ever 2.7 MWh Wabtec electric switcher locomotive",
+    "link": "https://electrek.co/2026/12/11/cn-takes-delivery-of-its-first-ever-2-7-mwh-wabtec-electric-switcher-locomotive/",
+    "description": "Canadian National (CN) became the latest North American railroad operator to bring battery power to its freight operations, after taking delivery of its first-ever Wabtec FLXdrive electric switcher earlier this week. \n\n\n\n more…",
+    "pubDate": "2026-12-11T12:38:49Z",
+    "source": "Electrek",
+    "sourceUrl": "https://electrek.co/2026/12/11/cn-takes-delivery-of-its-first-ever-2-7-mwh-wabtec-electric-switcher-locomotive/",
+    "category": "climate",
+    "author": "Jo Borrás",
+    "positivityScore": 4
+  },
+  {
     "title": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury",
     "link": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
     "description": "One mission, two independent spacecraft. After eight years travelling through the inner Solar System and a months-long sequence of arrival manoeuvres, the ESA/JAXA BepiColombo mission now has two orbiters at Mercury. The European Space Agency’s Mercury Planet…",
@@ -608,25 +693,14 @@
     "positivityScore": 4
   },
   {
-    "title": "GameChange Energy Secures 411 MWp of New Solar Projects in Latin America - Meditation Affinity",
-    "link": "https://meditationaffinity.com/health/gamechange-energy-secures-411-mwp-of-new-solar-projects-in-latin-america/",
-    "description": "Let's understand meditation and know the spiritual meditation benefits, types of meditation, meditation techniques, and meditation exercises.",
-    "pubDate": "2026-12-09T17:43:13Z",
-    "source": "Meditationaffinity.com",
-    "sourceUrl": "https://meditationaffinity.com/health/gamechange-energy-secures-411-mwp-of-new-solar-projects-in-latin-america/",
-    "category": "climate",
-    "author": "Sai Krishna",
-    "positivityScore": 4
-  },
-  {
-    "title": "Woolworths goes green with 41 new electric delivery vans",
-    "link": "https://electrek.co/2026/12/09/woolworths-goes-green-with-41-new-electric-delivery-vans/",
-    "description": "Woolworths is electrifying its last-mile delivery operations in New Zealand with the deployment of a new fleet of Foton electric box vans powered and charged by the energy infrastructure experts at Zenobē.\n\n\n\n more…",
-    "pubDate": "2026-12-09T12:38:05Z",
-    "source": "Electrek",
-    "sourceUrl": "https://electrek.co/2026/12/09/woolworths-goes-green-with-41-new-electric-delivery-vans/",
-    "category": "climate",
-    "author": "Jo Borrás",
+    "title": "Did fish have feelings?",
+    "link": "https://www.lifesciencesworld.com/did-fish-have-feelings/",
+    "description": "Did Fish Have Feelings? Unveiling the Emotional Lives of Aquatic Creatures Do fish possess emotions similar to those experienced by mammals? The answer, based on growing scientific evidence, is increasingly yes: fish are capable of experiencing a range of fee…",
+    "pubDate": "2026-12-12T01:29:18Z",
+    "source": "Lifesciencesworld.com",
+    "sourceUrl": "https://www.lifesciencesworld.com/did-fish-have-feelings/",
+    "category": "wildlife",
+    "author": "Ava Reynolds",
     "positivityScore": 4
   },
   {
@@ -641,12 +715,33 @@
     "positivityScore": 4
   },
   {
-    "title": "States brace to pay bigger share of food aid as millions kicked off Snap program",
-    "link": "https://www.theguardian.com/environment/2026/dec/11/states-lose-snap-food-stamp-assistance",
-    "description": "New restrictions and stricter work mandates, along with states paying more, have thrown program into disarray\nFor the first time in at least a decade, and maybe ever, Arizona food banks this year will feed more of the state’s residents than the national food stamp program, the Supplemental Nutrition Assistance Program (Snap).\nThat’s according to the Arizona Food Bank Network, whose member organizations are picking up the slack left by federal cuts to the program on which millions of Americans depend.\n Continue reading...",
-    "pubDate": "Fri, 11 Dec 2026 17:00:59 GMT",
+    "title": "Halle Bailey credits LGBTQ+ fans for her early success: 'You all have been so supportive'",
+    "link": "https://www.out.com/celebs/halle-bailey-lgbt-community",
+    "description": "From Ariel in The Little Mermaid to Nettie in The Color Purple, the singer and actress is showing gratitude to her passionate queer fanbase.",
+    "pubDate": "2026-12-11T21:39:16Z",
+    "source": "Out.com",
+    "sourceUrl": "https://www.out.com/celebs/halle-bailey-lgbt-community",
+    "category": "people",
+    "author": "Ricky Cornish",
+    "positivityScore": 4
+  },
+  {
+    "title": "Use of bee-killing pesticides in UK being approved ‘in secret’, campaigners say",
+    "link": "https://www.theguardian.com/environment/2026/dec/12/bee-killing-pesticides-uk-being-approved-wildlife-trusts",
+    "description": "Wildlife Trusts call for transparency and raise alarm over gaps in Labour’s plans for ‘complete ban’ on neonicotinoids\nThe use of bee-killing pesticides in the UK is being approved “in secret” say campaigners, as the number of requests to use them has risen in the last 10 years.\nWhen Labour came to power in July 2024, one of its first moves was to issue what it described as a “complete ban” on neonicotinoid pesticides that are toxic to pollinators. The plans were in response to widespread outrage over the previous Conservative government’s decision to authorise one specific pesticide, Cruiser SB, which contains the active ingredient thiamethoxam, for use on sugar beet crops during the preceding four years, via a process known as emergency authorisation.\n Continue reading...",
+    "pubDate": "Sat, 12 Dec 2026 07:00:30 GMT",
     "source": "The Guardian Environment",
-    "sourceUrl": "https://www.theguardian.com/environment/2026/dec/11/states-lose-snap-food-stamp-assistance",
+    "sourceUrl": "https://www.theguardian.com/environment/2026/dec/12/bee-killing-pesticides-uk-being-approved-wildlife-trusts",
+    "category": "climate",
+    "positivityScore": 2
+  },
+  {
+    "title": "Spreading thrift-mas cheer: four ideas for sustainable and meaningful Christmas gifts",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/12/four-ideas-for-sustainable-and-meaningful-christmas-gifts",
+    "description": "In a time of overconsumption it’s still possible to give something special without contributing to throwaway culture\n\nChange by degrees offers life hacks and sustainable living tips each Saturday to help reduce your household’s carbon footprint\n\nGot a question or tip for reducing household emissions? Email us at changebydegrees@theguardian.com\n\nA Kris Kringle among colleagues, family or friends has become a popular way to retain the fun of festive season without the cost and excess of buying for everyone.\nBut even the humble present swap can contribute to the $1bn wasted each year on unwanted gifts, according to the Australia Institute.\n Continue reading...",
+    "pubDate": "Fri, 11 Dec 2026 23:00:18 GMT",
+    "source": "The Guardian Environment",
+    "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/12/four-ideas-for-sustainable-and-meaningful-christmas-gifts",
     "category": "climate",
     "positivityScore": 2
   },
@@ -731,16 +826,6 @@
     "positivityScore": 2
   },
   {
-    "title": "Popular sweeteners may have hidden effects that last for generations",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261203013104.htm",
-    "description": "Scientists discovered that sucralose and stevia can disrupt gut bacteria and alter metabolic health markers in mice, with some effects persisting for two generations. Sucralose produced particularly lasting changes linked to inflammation and impaired blood sugar regulation, raising questions about its long-term safety in humans.",
-    "pubDate": "Mon, 07 Dec 2026 23:37:14 EST",
-    "source": "Science Daily Health",
-    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261203013104.htm",
-    "category": "health",
-    "positivityScore": 2
-  },
-  {
     "title": "Scientists uncover a hidden link between breathing, brainwaves, and memory",
     "link": "https://www.sciencedaily.com/releases/2026/11/261130075029.htm",
     "description": "Scientists have discovered that the brain closely tracks the unique shape of every breath, with subtle changes in breathing reflected in brainwaves associated with memory, emotion, and thinking. The findings reveal a previously underappreciated connection between breathing and the mind that could have important medical implications.",
@@ -821,10 +906,10 @@
     "positivityScore": 2
   },
   {
-    "title": "Rare bats get £260k home renovation to protect species",
+    "title": "Rare bats get £260,000 home renovation to protect species",
     "link": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss",
     "description": "A stone building and an old cottage are being renovated to make them better homes for rare bats.",
-    "pubDate": "Fri, 11 Dec 2026 23:01:13 GMT",
+    "pubDate": "Sat, 12 Dec 2026 07:12:44 GMT",
     "source": "BBC Science",
     "sourceUrl": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss",
     "category": "science",
@@ -881,6 +966,16 @@
     "positivityScore": 2
   },
   {
+    "title": "Venus’ scorching surface may be hiding evidence of a lost watery world",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261209060238.htm",
+    "description": "Venus may be a scorching, inhospitable world today, but its rocks could hold hidden clues to a much wetter past. Using a sophisticated NASA simulation chamber, researchers recreated the planet’s extreme surface conditions and discovered that its atmosphere can transform water-bearing minerals into new minerals capable of surviving intense heat and pressure. These minerals could preserve evidence of a time when Venus had more abundant water, potentially even on its surface.",
+    "pubDate": "Fri, 11 Dec 2026 19:41:38 EST",
+    "source": "Science Daily Top",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261209060238.htm",
+    "category": "science",
+    "positivityScore": 2
+  },
+  {
     "title": "Scientists discover how to destroy nearly indestructible “forever chemicals”",
     "link": "https://www.sciencedaily.com/releases/2026/12/261207182504.htm",
     "description": "Scientists have developed an innovative technology that uses hydrogen and palladium nanoparticles to break apart notoriously persistent forever chemicals. The system removed more than 90% of six tested PFAS compounds while chemically dismantling much of their extraordinarily durable structure.",
@@ -891,13 +986,25 @@
     "positivityScore": 2
   },
   {
-    "title": "MIT physicists push a surprisingly large object to the brink of the quantum world",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261207182454.htm",
-    "description": "MIT physicists have brought a surprisingly large object to the brink of the quantum world simply by measuring its movements. Using laser light and sophisticated data filtering, the researchers stripped away much of the ordinary vibrational noise in a mechanical beam about as long as the width of a human hair. The achievement pushes the boundaries of quantum physics and could help scientists finally determine whether gravity obeys quantum rules.",
-    "pubDate": "Mon, 07 Dec 2026 19:42:14 EST",
-    "source": "Science Daily Top",
-    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261207182454.htm",
+    "title": "These are the 20 best books of 2026, according to Amazon Books editors",
+    "link": "https://nypost.com/2026/12/11/shopping/the-20-best-books-of-2026-per-amazon-books-editors/",
+    "description": "Set against the competitive world of South Korea’s private education system, this multigenerational novel follows an immigrant family navigating ambition, sacrifice and the pressures of academic success. Min Jin Lee explores the complicated relationship betwe…",
+    "pubDate": "2026-12-11T13:02:00Z",
+    "source": "New York Post",
+    "sourceUrl": "https://nypost.com/2026/12/11/shopping/the-20-best-books-of-2026-per-amazon-books-editors/",
     "category": "science",
+    "author": "Angela Tricarico, Victoria McDonnell",
+    "positivityScore": 2
+  },
+  {
+    "title": "Meet 16-year-old Hamayit Rana from Chandigarh, one of 15 global finalists in the 2026 Breakthrough Junior Challenge, for her film on reprogramming brain immune cells to fight Alzheimer's disease",
+    "link": "https://timesofindia.indiatimes.com/education/news/meet-16-year-old-hamayit-rana-from-chandigarh-one-of-15-global-finalists-in-the-2026-breakthrough-junior-challenge-for-her-film-on-reprogramming-brain-immune-cells-to-fight-alzheimers-disease/articleshow/136645054.cms",
+    "description": "Sixteen-year-old Hamayit Rana from Chandigarh has been named one of 15 global finalists in the 2026 Breakthrough Junior Challenge and a Popular Vote Regional Champion. A student at Strawberry Fields High School, she created a science film titled Reprogramming…",
+    "pubDate": "2026-12-11T10:52:39Z",
+    "source": "The Times of India",
+    "sourceUrl": "https://timesofindia.indiatimes.com/education/news/meet-16-year-old-hamayit-rana-from-chandigarh-one-of-15-global-finalists-in-the-2026-breakthrough-junior-challenge-for-her-film-on-reprogramming-brain-immune-cells-to-fight-alzheimers-disease/articleshow/136645054.cms",
+    "category": "science",
+    "author": "Sanjay Sharma",
     "positivityScore": 2
   },
   {
@@ -909,116 +1016,6 @@
     "sourceUrl": "https://singularityhub.com/2026/12/10/chatgpt-and-claude-show-startling-signs-theyve-picked-up-the-language-of-biology/",
     "category": "science",
     "author": "Shelly Fan",
-    "positivityScore": 2
-  },
-  {
-    "title": "Teachers key to fostering early interest in science: BRIN head",
-    "link": "https://en.antaranews.com/news/449099/teachers-key-to-fostering-early-interest-in-science-brin-head",
-    "description": "Indonesia’s National Research and Innovation Agency (BRIN) Head Arif Satria emphasized that the key to fostering young people's early interest in ...",
-    "pubDate": "2026-12-10T08:05:21Z",
-    "source": "Antaranews.com",
-    "sourceUrl": "https://en.antaranews.com/news/449099/teachers-key-to-fostering-early-interest-in-science-brin-head",
-    "category": "science",
-    "author": "Sean F, Fauzul Azhim Bin Fakhrurazi",
-    "positivityScore": 2
-  },
-  {
-    "title": "Has Maryland already solved America’s healthcare cost problem?",
-    "link": "https://www.vox.com/good-medicine-newsletter/513910/universal-healthcare-hospital-budgets-medicare-for-all",
-    "description": "Everybody knows the big problem in American healthcare: It’s too expensive. And yet bringing costs under control is not as simple as it may sound.  If you cap payments to hospitals or physicians, that could mean hospitals lay off nurses or doctors close their…",
-    "pubDate": "2026-12-10T20:23:18Z",
-    "source": "Vox",
-    "sourceUrl": "https://www.vox.com/good-medicine-newsletter/513910/universal-healthcare-hospital-budgets-medicare-for-all",
-    "category": "health",
-    "author": "Dylan Scott",
-    "positivityScore": 2
-  },
-  {
-    "title": "What is post-quantum cryptography and why are the NSA, Google, OpenAI, and all the big technology companies are asking for it now",
-    "link": "https://timesofindia.indiatimes.com/technology/tech-news/what-is-post-quantum-cryptography-and-why-are-the-nsa-google-openai-and-all-the-big-technology-companies-are-asking-for-it-now/articleshow/136613320.cms",
-    "description": "The NSA and companies including Google, Apple and OpenAI want organisations to move to post-quantum cryptography now, after AI models from OpenAI and Anthropic found weaknesses in some of the maths that protects internet traffic. Here's what post-quantum cryp…",
-    "pubDate": "2026-12-10T09:04:26Z",
-    "source": "The Times of India",
-    "sourceUrl": "https://timesofindia.indiatimes.com/technology/tech-news/what-is-post-quantum-cryptography-and-why-are-the-nsa-google-openai-and-all-the-big-technology-companies-are-asking-for-it-now/articleshow/136613320.cms",
-    "category": "health",
-    "author": "TOI Tech Desk",
-    "positivityScore": 2
-  },
-  {
-    "title": "U.S. and South Korea revive stalled nuclear submarine talks after six-month freeze",
-    "link": "https://www.naturalnews.com/2026-12-11-south-korea-nuclear-submarine-freeze.html",
-    "description": "Trump approved a nuclear submarine deal with South Korea in late 2025 but only one round of talks has occurred since Seoul committed to $350 billion U.S. investment, which remains unresolved as negotiations resume U.S. raised concerns over South Korea’s treat…",
-    "pubDate": "2026-12-11T06:00:00Z",
-    "source": "Naturalnews.com",
-    "sourceUrl": "https://www.naturalnews.com/2026-12-11-south-korea-nuclear-submarine-freeze.html",
-    "category": "health",
-    "author": "Cassie B.",
-    "positivityScore": 2
-  },
-  {
-    "title": "Chapter 7 vs. Chapter 13 Bankruptcy: How to Choose the Right Debt Relief Option",
-    "link": "https://radaronline.com/p/chapter-7-vs-chapter-13-bankruptcy-how-to-choose-the-right-debt-relief-option/",
-    "description": "Compare Chapter 7 and Chapter 13 bankruptcy by eligibility, property protection, repayment, and cost. Learn which questions matter before choosing a chapter.",
-    "pubDate": "2026-12-11T05:00:00Z",
-    "source": "Radaronline.com",
-    "sourceUrl": "https://radaronline.com/p/chapter-7-vs-chapter-13-bankruptcy-how-to-choose-the-right-debt-relief-option/",
-    "category": "health",
-    "author": "Radar Staff",
-    "positivityScore": 2
-  },
-  {
-    "title": "NIH and Novo Nordisk Launch Trial Testing Semaglutide, the Drug in Ozempic and Wegovy, for Long COVID",
-    "link": "https://www.medicaldaily.com/nih-novo-nordisk-semaglutide-long-covid-trial-482286",
-    "description": "A new NIH and Novo Nordisk trial is testing semaglutide for long COVID, but the drug has not yet been shown to improve symptoms and should not be used off-label.",
-    "pubDate": "2026-12-11T04:33:08Z",
-    "source": "Medical Daily",
-    "sourceUrl": "https://www.medicaldaily.com/nih-novo-nordisk-semaglutide-long-covid-trial-482286",
-    "category": "health",
-    "author": "Cole Mercer",
-    "positivityScore": 2
-  },
-  {
-    "title": "Why is my neon tetra poop stringy?",
-    "link": "https://www.lifesciencesworld.com/why-is-my-neon-tetra-poop-stringy/",
-    "description": "Why is My Neon Tetra Poop Stringy? Understanding the Causes and Solutions Stringy, white neon tetra poop often indicates an internal parasitic infection or digestive issue. Addressing the underlying cause is crucial for the health and survival of your delicat…",
-    "pubDate": "2026-12-11T05:02:29Z",
-    "source": "Lifesciencesworld.com",
-    "sourceUrl": "https://www.lifesciencesworld.com/why-is-my-neon-tetra-poop-stringy/",
-    "category": "health",
-    "author": "Ava Reynolds",
-    "positivityScore": 2
-  },
-  {
-    "title": "I Can’t Hit My Way Out of This",
-    "link": "https://www.theplayerstribune.com/tiare-jennings-softball-athletes-unlimited-texas-volts",
-    "description": "Tiare Jennings has a chronic kidney disease called FSGS. She’s not ready to give up: “I wish I could tell you that I’ll get the transplant, recover, get back on the field, and put on that Team USA jersey at the Olympics.”",
-    "pubDate": "2026-12-10T14:49:07Z",
-    "source": "The Players' Tribune",
-    "sourceUrl": "https://www.theplayerstribune.com/tiare-jennings-softball-athletes-unlimited-texas-volts",
-    "category": "health",
-    "author": "Tiare Jennings",
-    "positivityScore": 2
-  },
-  {
-    "title": "Enough is Enough with RGGI",
-    "link": "https://wattsupwiththat.com/2026/12/10/enough-is-enough-with-rggi/",
-    "description": "The petition does not ask the court to decide whether RGGI is good policy. It asks the court to make the agencies follow the law and do an honest environmental review before locking in the next decade.\nThe post Enough is Enough with RGGI appeared first on Wat…",
-    "pubDate": "2026-12-11T02:03:00Z",
-    "source": "Wattsupwiththat.com",
-    "sourceUrl": "https://wattsupwiththat.com/2026/12/10/enough-is-enough-with-rggi/",
-    "category": "climate",
-    "author": "Guest Blogger",
-    "positivityScore": 2
-  },
-  {
-    "title": "New Zealand needs more data centres to grow our economy. We’ll be paying for them regardless – Simon Bridges",
-    "link": "https://www.nzherald.co.nz/nz/new-zealand-needs-more-data-centres-to-grow-our-economy-well-be-paying-for-them-regardless-simon-bridges/premium/WHMV5GE6YFGH7FL4QMCJSAHYYE/",
-    "description": "OPINION: New Zealand is a favoured nation to piggyback off the world's AI superpower.",
-    "pubDate": "2026-12-10T16:00:00Z",
-    "source": "New Zealand Herald",
-    "sourceUrl": "https://www.nzherald.co.nz/nz/new-zealand-needs-more-data-centres-to-grow-our-economy-well-be-paying-for-them-regardless-simon-bridges/premium/WHMV5GE6YFGH7FL4QMCJSAHYYE/",
-    "category": "climate",
-    "author": "Simon Bridges",
     "positivityScore": 2
   }
 ]
